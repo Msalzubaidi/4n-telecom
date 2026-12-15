@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الشبكات الأربع المحدودة | 4N Telecom</title>
+<meta name="claude:search" content="A bilingual Arabic and English company website for a Saudi wireless telecom and IT solutions firm. Visitors watch a looping tower video hero, browse four service categories shown directly in the menu, see animated counters and a moving partners strip, and send contact, demo or quote requests. Olive green and charcoal look with the company logo. Corporate landing page.">
+<meta name="description" content="الشبكات الأربع المحدودة (4N Telecom) — حلول الإنترنت، الشبكات والبنية التحتية وأبراج الاتصالات، الخوادم والحوسبة السحابية ومراكز البيانات، والأمن السيبراني في المملكة العربية السعودية منذ 2011.">
+{{FAVICON}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+  --mist:#F3F5F1;--paper:#FFFFFF;--ink:#1C2321;--ink-2:#4A5550;--night:#151B19;--night-2:#222A27;
+  --olive:#5E6C12;--olive-deep:#454F0C;--lime:#ACBC35;--line:#D5DBD0;--ok:#1F8A5B;--err:#B3261E;
+  --r:12px;--wrap:1220px;--font:"IBM Plex Sans Arabic",system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--mist);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg,video{display:block;max-width:100%}
+a{color:var(--olive)}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:700}
+h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+p{margin:0}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:24px}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:99}.skip:focus{inset-inline-start:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:.98rem;padding:13px 24px;border-radius:8px;border:2px solid transparent;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-olive{background:var(--olive);color:#fff}.btn-olive:hover{background:var(--olive-deep)}
+.btn-lime{background:var(--lime);color:var(--ink)}.btn-lime:hover{background:#c3d15a}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:500;margin-bottom:16px}
+.eyebrow i{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(172,188,53,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(172,188,53,0)}100%{box-shadow:0 0 0 0 rgba(172,188,53,0)}}
+section.block{padding:110px 0}
+.head{max-width:720px;margin-bottom:52px}
+.head p{color:var(--ink-2);margin-top:14px;font-size:1.06rem}
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+[data-reveal="side"]{transform:translateX(40px)}[dir="ltr"] [data-reveal="side"]{transform:translateX(-40px)}
+[data-reveal].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-reveal]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">انتقل إلى المحتوى</a>
+
+<!-- ============ TOP BAR + HEADER ============ -->
+<style>
+.topbar{background:var(--night);color:#c9d1cc;font-size:.85rem}
+.topbar .wrap{display:flex;align-items:center;gap:22px;height:40px}
+.topbar a{color:#c9d1cc;text-decoration:none;display:inline-flex;align-items:center;gap:7px;direction:ltr}
+.topbar a:hover{color:#fff}
+.topbar svg{width:14px;height:14px;stroke:var(--lime)}
+.topbar .loc{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px}
+.lang{border:1px solid #3a4440;background:transparent;color:#fff;font:inherit;font-size:.8rem;font-weight:600;padding:3px 12px;border-radius:6px;cursor:pointer}
+.lang:hover{background:#2c3531}
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 8px 24px rgba(28,35,33,.08)}
+.bar{display:flex;align-items:center;gap:20px;height:80px;transition:height .3s}
+header.scrolled .bar{height:68px}
+.brand .logo{height:52px;width:auto;transition:height .3s}
+header.scrolled .brand .logo{height:44px}
+nav.main{margin-inline-start:auto;display:flex;align-items:center;gap:2px}
+nav.main a{position:relative;color:var(--ink);text-decoration:none;padding:10px 11px;font-weight:600;font-size:.93rem;white-space:nowrap}
+nav.main a::after{content:"";position:absolute;inset-inline:11px;bottom:4px;height:2px;background:var(--lime);transform:scaleX(0);transition:transform .3s var(--ease)}
+nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
+nav.main a.active{color:var(--olive)}
+.menu-btn{display:none;margin-inline-start:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer}
+.menu-btn[aria-expanded="true"]{background:var(--ink);color:#fff}
+@media (max-width:1180px){
+  nav.main{display:none;position:absolute;top:100%;inset-inline:0;background:var(--paper);flex-direction:column;align-items:stretch;padding:10px 24px 18px;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(28,35,33,.1)}
+  nav.main.open{display:flex}
+  nav.main a{padding:13px 4px;border-bottom:1px solid #eef1ea}
+  nav.main a::after{display:none}
+  .menu-btn{display:block}
+  .bar .btn-olive{display:none}
+}
+@media (max-width:640px){.topbar .loc,.topbar .mail{display:none}.brand .logo{height:42px}}
+</style>
+<div class="topbar">
+  <div class="wrap">
+    <a href="tel:+966504391011"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+966 50 439 1011</a>
+    <a class="mail" href="mailto:sales@4ntelecom.com"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>sales@4ntelecom.com</a>
+    <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" style="width:14px;height:14px;stroke:var(--lime)"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="topLoc">المملكة العربية السعودية</span></span>
+    <button class="lang" id="langBtn" aria-label="Switch language">EN</button>
+  </div>
+</div>
+<header class="top" id="hdr">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="4N Telecom">{{LOGO}}</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" data-i18n="menu">القائمة</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#top" data-i18n="navHome">الرئيسية</a>
+      <a href="#internet" data-i18n="t1">حلول الإنترنت</a>
+      <a href="#infra" data-i18n="t2s">الشبكات والأبراج</a>
+      <a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a>
+      <a href="#security" data-i18n="t4">الأمن السيبراني</a>
+      <a href="#about" data-i18n="navAbout">من نحن</a>
+      <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-olive" href="#contact" data-form="quote" data-i18n="ctaQuote">اطلب عرض سعر</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;min-height:calc(100svh - 120px);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(15,20,18,.9) 0%,rgba(15,20,18,.7) 45%,rgba(15,20,18,.25) 100%)}
+[dir="ltr"] .hero::before{background:linear-gradient(90deg,rgba(15,20,18,.9) 0%,rgba(15,20,18,.7) 45%,rgba(15,20,18,.25) 100%)}
+.hero canvas{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;opacity:.55}
+.hero .wrap{position:relative;z-index:3;width:100%;padding-block:90px 150px}
+.hero .eyebrow{color:#dfe6d8}
+.hero h1{font-size:clamp(2.3rem,5vw,4rem);max-width:15ch;letter-spacing:-.01em}
+[dir="ltr"] .hero h1{font-size:clamp(2.1rem,4.2vw,3.4rem);max-width:20ch}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.6em);animation:word .9s var(--ease) forwards}
+@keyframes word{to{opacity:1;transform:none}}
+.hero .lead{font-size:1.18rem;color:#d7ddd9;margin-top:22px;max-width:50ch;opacity:0;animation:word 1s var(--ease) 1.1s forwards}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;opacity:0;animation:word 1s var(--ease) 1.35s forwards}
+.hero .btn-line{color:#fff}.hero .btn-line:hover{background:#fff;color:var(--ink)}
+.scroll-cue{position:absolute;z-index:3;bottom:118px;inset-inline-end:24px;color:#cfd6d1;font-size:.8rem;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-cue span{width:22px;height:36px;border:2px solid #cfd6d1;border-radius:12px;position:relative}
+.scroll-cue span::after{content:"";position:absolute;top:6px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--lime);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+/* category tiles overlapping hero */
+.cats{position:relative;z-index:5;margin-top:-90px}
+.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cats a{display:flex;flex-direction:column;gap:12px;height:100%;padding:26px 24px;background:var(--paper);border-radius:var(--r);text-decoration:none;color:var(--ink);box-shadow:0 18px 40px rgba(20,26,24,.12);border-bottom:4px solid transparent;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.cats a:hover{transform:translateY(-8px);border-color:var(--lime);box-shadow:0 26px 50px rgba(20,26,24,.18)}
+.cats .ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:#f1f4e0;color:var(--olive);transition:background .35s,color .35s}
+.cats a:hover .ico{background:var(--olive);color:#fff}
+.cats .ico svg{width:28px;height:28px;stroke:currentColor}
+.cats b{font-size:1.08rem}
+.cats small{color:var(--ink-2);font-size:.9rem;line-height:1.6}
+@media (max-width:980px){.cats ul{grid-template-columns:1fr 1fr}.scroll-cue{display:none}}
+@media (max-width:560px){.cats ul{grid-template-columns:1fr}.cats{margin-top:-60px}.hero .wrap{padding-block:70px 110px}}
+</style>
+<section class="hero" id="top">
+  <img class="poster" src="img/hero-poster.jpg" alt="" aria-hidden="true">
+  <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="eyebrow"><i aria-hidden="true"></i><span data-i18n="since">أكثر من 15 عامًا من الخبرة في الاتصالات وتقنية المعلومات</span></p>
+    <h1 id="heroTitle" data-i18n="heroTitle">اتصال لاسلكي موثوق وبنية تحتية متكاملة، من البرج إلى السحابة</h1>
+    <p class="lead" data-i18n="heroLead">شريكك التقني المتكامل: نصمّم بنيتك التقنية، وننفّذها، ونتولّى تشغيلها وحمايتها.</p>
+    <div class="ctas">
+      <a class="btn btn-lime" href="#contact" data-form="demo" data-i18n="ctaDemo">اطلب عرضًا توضيحيًا</a>
+      <a class="btn btn-line" href="#internet" data-i18n="ctaServices">استعرض الخدمات</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<div class="cats wrap">
+  <ul>
+    <li data-reveal><a href="#internet"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 5-4 13 0 18M12 3c4 5 4 13 0 18"/></svg></span><b data-i18n="t1">حلول الإنترنت</b><small data-i18n="c1">اتصال سريع ومستقر للأعمال، مع خطوط احتياطية.</small></a></li>
+    <li data-reveal style="transition-delay:.1s"><a href="#infra"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 6 8 21M12 6l4 15M9.3 16h5.4M10.3 11.5h3.4"/><path d="M8 4.5a6 6 0 0 1 8 0M5.5 2.5a10 10 0 0 1 13 0"/></svg></span><b data-i18n="t2s">الشبكات والأبراج</b><small data-i18n="c2">روابط لاسلكية بين المواقع وأبراج اتصالات.</small></a></li>
+    <li data-reveal style="transition-delay:.2s"><a href="#cloud"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="3" width="16" height="6" rx="1.5"/><rect x="4" y="11" width="16" height="6" rx="1.5"/><path d="M8 6h.01M8 14h.01M8 21h8"/></svg></span><b data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</b><small data-i18n="c3">خوادم وتخزين وسحابة، مع خطط للتعافي.</small></a></li>
+    <li data-reveal style="transition-delay:.3s"><a href="#security"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b data-i18n="t4">الأمن السيبراني</b><small data-i18n="c4">حماية ومراقبة على مدار الساعة.</small></a></li>
+  </ul>
+</div>
+
+<!-- ============ STATS ============ -->
+<style>
+.stats{padding:80px 0 20px}
+.stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stats li{border-inline-start:3px solid var(--lime);padding-inline-start:20px}
+.stats b{display:block;font-size:clamp(2.2rem,4vw,3.2rem);line-height:1.1;color:var(--olive);font-weight:700;direction:ltr;text-align:start}
+[dir="rtl"] .stats b{text-align:right}
+.stats span{color:var(--ink-2)}
+@media (max-width:760px){.stats ul{grid-template-columns:1fr 1fr}}
+</style>
+<section class="stats" aria-label="Key figures">
+  <div class="wrap">
+    <ul>
+      <li data-reveal><b><span class="count" data-to="15">0</span>+</b><span data-i18n="s1">عامًا من الخبرة منذ 2011</span></li>
+      <li data-reveal style="transition-delay:.1s"><b><span class="count" data-to="4">0</span></b><span data-i18n="s2">مجالات خدمة متكاملة</span></li>
+      <li data-reveal style="transition-delay:.2s"><b><span class="count" data-to="9">0</span>+</b><span data-i18n="s3">شركاء تقنيون عالميون</span></li>
+      <li data-reveal style="transition-delay:.3s"><b>EMEA</b><span data-i18n="s4">مشاريع في الشرق الأوسط وأوروبا وأفريقيا</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-media{position:relative}
+.about-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.about-media .tag{position:absolute;inset-inline-end:-18px;bottom:34px;background:var(--olive);color:#fff;border-radius:12px;padding:18px 22px;box-shadow:0 18px 40px rgba(20,26,24,.25);animation:float 5s ease-in-out infinite}
+.about-media .tag b{display:block;font-size:2rem;line-height:1}
+@keyframes float{50%{transform:translateY(-10px)}}
+.story p{color:var(--ink-2)}.story p+p{margin-top:16px}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.vm div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.vm h3{display:flex;align-items:center;gap:10px;color:var(--olive-deep);font-size:1.1rem}
+.vm h3 svg{width:22px;height:22px;flex:none}
+.vm p{color:var(--ink-2);margin-top:8px;font-size:.95rem}
+.goals{margin-top:64px}
+.goals h3{font-size:1.35rem;margin-bottom:22px}
+.goals ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.goals li{background:var(--paper);border-radius:var(--r);padding:22px;border:1px solid var(--line);color:var(--ink-2);transition:transform .3s var(--ease),border-color .3s}
+.goals li:hover{transform:translateY(-4px);border-color:var(--lime)}
+.goals li b{display:block;color:var(--ink);margin-bottom:4px}
+@media (max-width:980px){.about-grid{grid-template-columns:1fr}.about-media .tag{inset-inline-end:12px}.goals ul{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.vm,.goals ul{grid-template-columns:1fr}}
+</style>
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media" data-reveal="side">
+        <img src="img/tower-sky.webp" alt="برج اتصالات لاسلكية" data-i18n-alt="altAbout" loading="lazy" width="992" height="740">
+        <div class="tag"><b>2011</b><span data-i18n="estShort">سنة التأسيس</span></div>
+      </div>
+      <div class="story" data-reveal>
+        <p class="eyebrow" style="color:var(--olive)"><i aria-hidden="true"></i><span data-i18n="aboutEyebrow">من نحن</span></p>
+        <h2 data-i18n="aboutTitle">شريك تقني واحد لبنيتك الرقمية كاملة</h2>
+        <p style="margin-top:20px" data-i18n="about1">تأسست الشبكات الأربع المحدودة (4N Telecom) عام 2011، ويقع مقرّها في المملكة العربية السعودية. نقدّم منتجات وحلول الاتصال اللاسلكي والشبكات لعملائنا في الشرق الأوسط وأوروبا وأفريقيا، وقد توسّعت خدماتنا لتشمل البنية التحتية وأبراج الاتصالات، والخوادم ومراكز البيانات، والأمن السيبراني.</p>
+        <p data-i18n="about2">نحن مزوّد حلول متكامل: نصمّم الشبكة ونركّبها ونشغّلها، ونواصل دعمها بعد التسليم. نخدم الشركات والجهات الحكومية والبلديات ومزوّدي الخدمة في تطبيقات متعددة، منها البث والفيديو والمراقبة والمعاملات الإلكترونية وربط شبكات الإنترنت والإنترانت.</p>
+        <div class="vm">
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/></svg><span data-i18n="visionT">رؤيتنا</span></h3><p data-i18n="visionP">أن نكون الشريك التقني الأكثر موثوقية في المنطقة في بناء بنية رقمية متصلة وآمنة وقابلة للتوسّع.</p></div>
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg><span data-i18n="missionT">رسالتنا</span></h3><p data-i18n="missionP">تقديم حلول اتصالات وتقنية متكاملة وفق المعايير العالمية، وتسليمها في موعدها، مع خدمة ما بعد البيع ترافقك طوال عمر المشروع.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="goals">
+      <h3 data-reveal data-i18n="goalsT">أهدافنا</h3>
+      <ul>
+        <li data-reveal><b data-i18n="g1t">اتصال دون انقطاع</b><span data-i18n="g1">شبكات مصمّمة باحتياطية كاملة تضمن استمرارية أعمالك.</span></li>
+        <li data-reveal style="transition-delay:.08s"><b data-i18n="g2t">الأمان منذ التصميم</b><span data-i18n="g2">الحماية جزء أساسي من كل حل نبنيه، لا إضافة لاحقة.</span></li>
+        <li data-reveal style="transition-delay:.16s"><b data-i18n="g3t">قابلية التوسّع</b><span data-i18n="g3">بنية تحتية تنمو مع احتياجاتك دون الحاجة إلى إعادة بنائها.</span></li>
+        <li data-reveal><b data-i18n="g4t">الشفافية في التنفيذ</b><span data-i18n="g4">جداول زمنية واضحة وتقارير دورية في كل مرحلة.</span></li>
+        <li data-reveal style="transition-delay:.08s"><b data-i18n="g5t">تأهيل الكفاءات المحلية</b><span data-i18n="g5">تدريب المهندسين في المملكة على أحدث التقنيات.</span></li>
+        <li data-reveal style="transition-delay:.16s"><b data-i18n="g6t">شراكة طويلة الأمد</b><span data-i18n="g6">دعم وصيانة ومراقبة مستمرة بعد التسليم.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (each category full) ============ -->
+<style>
+.svc{padding:100px 0;scroll-margin-top:80px}
+.svc:nth-of-type(even){background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.svc.flip .svc-media{order:2}
+.svc-media{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:5/4;box-shadow:0 24px 50px rgba(20,26,24,.16)}
+.svc-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.svc-media.in img{transform:scale(1)}
+.svc-media:hover img{transform:scale(1.05)}
+.svc-media .num{position:absolute;top:18px;inset-inline-start:18px;background:rgba(255,255,255,.95);border-radius:10px;width:54px;height:54px;display:grid;place-items:center;color:var(--olive)}
+.svc-media .num svg{width:28px;height:28px;stroke:currentColor}
+.svc h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+.svc .intro{color:var(--ink-2);margin-top:14px;font-size:1.06rem}
+.svc ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.svc li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:10px;background:var(--mist);border:1px solid transparent;transition:border-color .3s,transform .3s var(--ease)}
+.svc:nth-of-type(even) li{background:var(--mist)}
+.svc:nth-of-type(odd) li{background:var(--paper)}
+.svc li:hover{border-color:var(--lime);transform:translateX(-4px)}
+[dir="ltr"] .svc li:hover{transform:translateX(4px)}
+.svc li svg{flex:none;width:22px;height:22px;margin-top:3px;color:var(--olive)}
+.svc li b{display:block;font-weight:600}
+.svc li small{color:var(--ink-2);font-size:.9rem}
+.svc .more{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+@media (max-width:980px){.svc-grid{grid-template-columns:1fr;gap:36px}.svc.flip .svc-media{order:0}}
+</style>
+{{SERVICES}}
+
+<!-- ============ PROBLEM BAND ============ -->
+<style>
+.prob{position:relative;color:#fff;padding:120px 0;overflow:hidden;background:var(--night)}
+.prob .bg{position:absolute;inset:-15% 0;background:url('img/towers-night.webp') center/cover no-repeat;will-change:transform}
+.prob::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(15,20,18,.94),rgba(15,20,18,.55))}
+[dir="ltr"] .prob::before{background:linear-gradient(90deg,rgba(15,20,18,.94),rgba(15,20,18,.55))}
+.prob .wrap{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.signal{position:relative;width:120px;height:120px;display:grid;place-items:center}
+.signal span{position:absolute;inset:0;border:2px solid var(--lime);border-radius:50%;opacity:0;animation:ring 2.6s ease-out infinite}
+.signal span:nth-child(2){animation-delay:.85s}.signal span:nth-child(3){animation-delay:1.7s}
+@keyframes ring{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.signal svg{width:52px;height:52px;stroke:var(--lime)}
+.prob h2{font-size:clamp(1.8rem,3.4vw,2.7rem);max-width:22ch}
+.prob p{color:#d7ddd9;margin-top:14px;max-width:56ch;font-size:1.08rem}
+.prob .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.prob .btn-line{color:#fff}.prob .btn-line:hover{background:#fff;color:var(--ink)}
+@media (max-width:700px){.prob .wrap{grid-template-columns:1fr}}
+</style>
+<section class="prob" aria-labelledby="probT">
+  <div class="bg" id="parallax"></div>
+  <div class="wrap">
+    <div class="signal" aria-hidden="true"><span></span><span></span><span></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1" fill="#ACBC35"/></svg></div>
+    <div data-reveal>
+      <h2 id="probT" data-i18n="probT">هل تعاني من ضعف الإنترنت أو انقطاعه؟</h2>
+      <p data-i18n="probP">يشخّص مهندسو الشبكات الأربع سبب المشكلة ويعالجونها بسرعة، سواء كانت في التغطية أو الأجهزة أو التمديدات أو لدى مزوّد الخدمة.</p>
+      <div class="ctas">
+        <a class="btn btn-lime" href="tel:+966504391011" data-i18n="probCall">اتصل بنا الآن</a>
+        <a class="btn btn-line" href="https://wa.me/966504391011" target="_blank" rel="noopener" data-i18n="probWa">راسلنا على واتساب</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.steps::before,.steps::after{content:"";position:absolute;top:27px;inset-inline:28px;height:2px;background:var(--line)}
+.steps::after{background:var(--lime);transform:scaleX(0);transform-origin:right;transition:transform 1.8s var(--ease)}
+[dir="ltr"] .steps::after{transform-origin:left}
+.steps.in::after{transform:scaleX(1)}
+.steps li{position:relative;z-index:1}
+.steps .n{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--paper);border:2px solid var(--olive);color:var(--olive);font-weight:700;font-size:1.15rem;margin-bottom:18px;transition:background .4s,color .4s}
+.steps.in .n{background:var(--olive);color:#fff}
+.steps li:nth-child(2) .n{transition-delay:.45s}.steps li:nth-child(3) .n{transition-delay:.9s}.steps li:nth-child(4) .n{transition-delay:1.35s}
+.steps h3{font-size:1.1rem}
+.steps p{color:var(--ink-2);font-size:.95rem;margin-top:6px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:36px}.steps::before,.steps::after{display:none}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <h2 data-i18n="procTitle">كيف ننفّذ مشروعك</h2>
+      <p data-i18n="procLead">نتّبع المنهجية نفسها في كل مشروع، مهما كان حجمه.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li><span class="n">1</span><h3 data-i18n="st1">الدراسة والمسح الميداني</h3><p data-i18n="st1p">نزور الموقع لفهم احتياجاتك وتقييم البنية الحالية.</p></li>
+      <li><span class="n">2</span><h3 data-i18n="st2">التصميم وعرض السعر</h3><p data-i18n="st2p">حل مفصّل بجدول زمني وتكلفة واضحة.</p></li>
+      <li><span class="n">3</span><h3 data-i18n="st3">التنفيذ والاختبار</h3><p data-i18n="st3p">فرق ميدانية معتمدة واختبارات قبول موثّقة.</p></li>
+      <li><span class="n">4</span><h3 data-i18n="st4">التشغيل والدعم</h3><p data-i18n="st4p">مراقبة وصيانة دورية ودعم على مدار الساعة.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PARTNERS MARQUEE ============ -->
+<style>
+.partners{padding:56px 0;background:var(--paper);border-block:1px solid var(--line);overflow:hidden}
+.partners h2{font-size:1.2rem;text-align:center;margin-bottom:26px;color:var(--ink-2);font-weight:600}
+.marquee{display:flex;direction:ltr;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee ul{list-style:none;margin:0;padding:0;display:flex;gap:56px;padding-right:56px;flex:none;animation:slide 32s linear infinite}
+.marquee:hover ul{animation-play-state:paused}
+.marquee li{font-weight:700;font-size:1.35rem;color:#8b958f;white-space:nowrap;transition:color .3s}
+.marquee li:hover{color:var(--olive)}
+@keyframes slide{to{transform:translateX(-100%)}}
+</style>
+<section class="partners" aria-labelledby="partnersT">
+  <h2 id="partnersT" data-i18n="partnersT">شركاؤنا التقنيون</h2>
+  <div class="marquee">
+    <ul><li>Cambium Networks</li><li>Zebra</li><li>Peplink</li><li>InfiNet Wireless</li><li>LightPointe</li><li>Meritech</li><li>Microsense</li><li>Comtech EF Data</li><li>iDirect</li></ul>
+    <ul aria-hidden="true"><li>Cambium Networks</li><li>Zebra</li><li>Peplink</li><li>InfiNet Wireless</li><li>LightPointe</li><li>Meritech</li><li>Microsense</li><li>Comtech EF Data</li><li>iDirect</li></ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.info dl{margin:28px 0 0;display:grid;gap:18px}
+.info dl div{display:flex;gap:14px;align-items:flex-start}
+.info .ic{flex:none;width:44px;height:44px;border-radius:10px;background:#f1f4e0;color:var(--olive);display:grid;place-items:center}
+.info .ic svg{width:20px;height:20px;stroke:currentColor}
+.info dt{font-size:.85rem;color:var(--ink-2)}
+.info dd{margin:0;font-weight:600;font-size:1.05rem}
+.info dd a{color:var(--ink);text-decoration:none;direction:ltr;display:inline-block}
+.info dd a:hover{color:var(--olive)}
+.formbox{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 20px 50px rgba(20,26,24,.06)}
+.form-tabs{display:flex;gap:6px;background:var(--mist);padding:6px;border-radius:var(--r);margin-bottom:24px}
+.form-tabs button{flex:1;font:inherit;font-weight:600;font-size:.95rem;border:0;background:transparent;color:var(--ink-2);padding:12px 8px;border-radius:8px;cursor:pointer;transition:background .25s,color .25s}
+.form-tabs button[aria-selected="true"]{background:var(--olive);color:#fff}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-weight:600;font-size:.92rem}
+.field label span{color:var(--ink-2);font-weight:400}
+input,select,textarea{font:inherit;font-size:1rem;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 3px rgba(94,108,18,.2)}
+textarea{min-height:120px;resize:vertical}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:.92rem;font-weight:500;cursor:pointer}
+.checks input{width:auto;accent-color:var(--olive)}
+.checks label:has(input:checked){border-color:var(--olive);background:#f1f4e0;color:var(--olive-deep)}
+.form-pane{animation:pane .45s var(--ease)}
+@keyframes pane{from{opacity:0;transform:translateY(10px)}}
+.form-pane[hidden]{display:none}
+.form-msg{margin-top:14px;font-weight:600;font-size:.95rem}
+.form-msg.ok{color:var(--ok)}.form-msg.err{color:var(--err)}
+.field.invalid input,.field.invalid textarea,.field.invalid select{border-color:var(--err)}
+@media (max-width:980px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:600px){form .row{grid-template-columns:1fr}.form-tabs button{font-size:.8rem;padding:10px 4px}.formbox{padding:18px}}
+</style>
+<section class="block" id="contact">
+  <div class="wrap contact-grid">
+    <div class="info" data-reveal>
+      <p class="eyebrow" style="color:var(--olive)"><i aria-hidden="true"></i><span data-i18n="cEyebrow">نحن هنا لمساعدتك</span></p>
+      <h2 data-i18n="cTitle">تواصل معنا</h2>
+      <p style="color:var(--ink-2);margin-top:14px" data-i18n="cLead">اختر نوع طلبك، وسيتواصل معك أحد مهندسينا خلال يوم عمل واحد.</p>
+      <dl>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><dt data-i18n="cMobile">الهاتف / واتساب</dt><dd><a href="tel:+966504391011">+966 50 439 1011</a></dd></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><dt data-i18n="cSales">المبيعات</dt><dd><a href="mailto:sales@4ntelecom.com">sales@4ntelecom.com</a></dd></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg></span><div><dt data-i18n="cInfo">الاستفسارات العامة</dt><dd><a href="mailto:info@4ntelecom.com">info@4ntelecom.com</a></dd></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><dt data-i18n="cAddr">المقر الرئيسي</dt><dd data-i18n="cAddrV">المملكة العربية السعودية</dd></div></div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 5-4 13 0 18M12 3c4 5 4 13 0 18"/></svg></span><div><dt data-i18n="cWeb">الموقع الإلكتروني</dt><dd><a href="https://www.4ntelecom.com" target="_blank" rel="noopener">www.4ntelecom.com</a></dd></div></div>
+      </dl>
+    </div>
+
+    <div class="formbox" data-reveal>
+      <div class="form-tabs" role="tablist" aria-label="Request type">
+        <button role="tab" id="ft-contact" aria-controls="f-contact" aria-selected="true" data-i18n="fContact">تواصل معنا</button>
+        <button role="tab" id="ft-demo" aria-controls="f-demo" aria-selected="false" tabindex="-1" data-i18n="fDemo">طلب عرض توضيحي</button>
+        <button role="tab" id="ft-quote" aria-controls="f-quote" aria-selected="false" tabindex="-1" data-i18n="fQuote">طلب عرض سعر</button>
+      </div>
+      <form class="form-pane" id="f-contact" role="tabpanel" aria-labelledby="ft-contact" data-kind="contact" novalidate>
+        <div class="row">
+          <div class="field"><label for="c-name" data-i18n="lName">الاسم الكامل</label><input id="c-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="c-email" data-i18n="lEmail">البريد الإلكتروني</label><input id="c-email" name="email" type="email" required autocomplete="email" dir="ltr"></div>
+        </div>
+        <div class="field"><label for="c-phone" data-i18n="lPhoneOpt">رقم الهاتف <span>(اختياري)</span></label><input id="c-phone" name="phone" type="tel" autocomplete="tel" dir="ltr"></div>
+        <div class="field"><label for="c-msg" data-i18n="lMsg">رسالتك</label><textarea id="c-msg" name="message" required></textarea></div>
+        <button class="btn btn-olive" type="submit" data-i18n="bSend">إرسال الرسالة</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+      <form class="form-pane" id="f-demo" role="tabpanel" aria-labelledby="ft-demo" data-kind="demo" novalidate hidden>
+        <div class="row">
+          <div class="field"><label for="d-name" data-i18n="lName">الاسم الكامل</label><input id="d-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="d-company" data-i18n="lCompany">اسم الشركة</label><input id="d-company" name="company" required autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="d-email" data-i18n="lEmail">البريد الإلكتروني</label><input id="d-email" name="email" type="email" required dir="ltr"></div>
+          <div class="field"><label for="d-phone" data-i18n="lPhone">رقم الهاتف</label><input id="d-phone" name="phone" type="tel" required dir="ltr"></div>
+        </div>
+        <div class="field"><label for="d-svc" data-i18n="lDemoSvc">الحل الذي تريد مشاهدته</label>
+          <select id="d-svc" name="service" required>
+            <option value="" data-i18n="oChoose">اختر…</option>
+            <option value="internet" data-i18n="t1">حلول الإنترنت</option>
+            <option value="infra" data-i18n="t2">الشبكات والبنية التحتية والأبراج</option>
+            <option value="cloud" data-i18n="t3">الخوادم والحوسبة السحابية ومراكز البيانات</option>
+            <option value="security" data-i18n="t4">الأمن السيبراني</option>
+          </select>
+        </div>
+        <div class="row">
+          <div class="field"><label for="d-date" data-i18n="lDate">الموعد المفضّل</label><input id="d-date" name="date" type="date"></div>
+          <div class="field"><label for="d-mode" data-i18n="lMode">طريقة العرض</label>
+            <select id="d-mode" name="mode"><option value="online" data-i18n="oOnline">اجتماع عبر الإنترنت</option><option value="onsite" data-i18n="oOnsite">زيارة في موقعكم</option><option value="office" data-i18n="oOffice">في مكتبنا</option></select></div>
+        </div>
+        <button class="btn btn-olive" type="submit" data-i18n="bDemo">احجز العرض التوضيحي</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+      <form class="form-pane" id="f-quote" role="tabpanel" aria-labelledby="ft-quote" data-kind="quote" novalidate hidden>
+        <div class="row">
+          <div class="field"><label for="q-name" data-i18n="lName">الاسم الكامل</label><input id="q-name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="q-company" data-i18n="lCompany">اسم الشركة</label><input id="q-company" name="company" required autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="q-email" data-i18n="lEmail">البريد الإلكتروني</label><input id="q-email" name="email" type="email" required dir="ltr"></div>
+          <div class="field"><label for="q-phone" data-i18n="lPhone">رقم الهاتف</label><input id="q-phone" name="phone" type="tel" required dir="ltr"></div>
+        </div>
+        <div class="field"><label data-i18n="lServices">الخدمات المطلوبة</label>
+          <div class="checks" id="q-checks">
+            <label><input type="checkbox" name="services" value="internet"><span data-i18n="t1">حلول الإنترنت</span></label>
+            <label><input type="checkbox" name="services" value="infra"><span data-i18n="t2s">الشبكات والأبراج</span></label>
+            <label><input type="checkbox" name="services" value="cloud"><span data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</span></label>
+            <label><input type="checkbox" name="services" value="security"><span data-i18n="t4">الأمن السيبراني</span></label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="q-sites" data-i18n="lSites">عدد المواقع / الفروع</label><input id="q-sites" name="sites" type="number" min="1" value="1" dir="ltr"></div>
+          <div class="field"><label for="q-time" data-i18n="lTime">موعد التنفيذ المتوقع</label>
+            <select id="q-time" name="timeline"><option value="asap" data-i18n="oAsap">في أقرب وقت</option><option value="1-3" data-i18n="o13">خلال 1–3 أشهر</option><option value="3+" data-i18n="o3p">بعد 3 أشهر</option><option value="study" data-i18n="oStudy">ما زلنا في مرحلة الدراسة</option></select></div>
+        </div>
+        <div class="field"><label for="q-msg" data-i18n="lDetails">تفاصيل المشروع</label><textarea id="q-msg" name="message" required data-i18n-ph="phDetails" placeholder="مثال: ربط 5 فروع بالمقر الرئيسي مع جدار حماية وخط إنترنت احتياطي"></textarea></div>
+        <button class="btn btn-olive" type="submit" data-i18n="bQuote">أرسل طلب عرض السعر</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:var(--night);color:#aeb8b2;padding:64px 0 28px;font-size:.93rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer .logo{height:60px;width:auto}
+footer h4{color:#fff;margin:0 0 14px;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a{color:#aeb8b2;text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--lime)}
+.copy{margin-top:44px;padding-top:20px;border-top:1px solid #2c3531;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wa{position:fixed;inset-inline-start:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#1F8A5B;display:grid;place-items:center;box-shadow:0 8px 22px rgba(20,26,24,.3)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1F8A5B;animation:ring 2.4s ease-out infinite}
+.wa svg{width:30px;height:30px}
+.totop{position:fixed;inset-inline-end:20px;bottom:24px;z-index:60;width:46px;height:46px;border-radius:50%;border:0;background:var(--olive);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop svg{width:20px;height:20px;stroke:currentColor}
+@media (max-width:860px){.foot{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" aria-label="4N Telecom">{{LOGO_WHITE}}</a>
+        <p style="margin-top:16px;max-width:38ch" data-i18n="footAbout">منتجات وحلول اتصال لاسلكي موثوقة منذ 2011، من مقرّنا في المملكة العربية السعودية.</p>
+      </div>
+      <div>
+        <h4 data-i18n="navServices">خدماتنا</h4>
+        <ul>
+          <li><a href="#internet" data-i18n="t1">حلول الإنترنت</a></li>
+          <li><a href="#infra" data-i18n="t2s">الشبكات والأبراج</a></li>
+          <li><a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a></li>
+          <li><a href="#security" data-i18n="t4">الأمن السيبراني</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="navContact">تواصل معنا</h4>
+        <ul>
+          <li><a href="tel:+966504391011" dir="ltr">+966 50 439 1011</a></li>
+          <li><a href="mailto:sales@4ntelecom.com">sales@4ntelecom.com</a></li>
+          <li><a href="mailto:info@4ntelecom.com">info@4ntelecom.com</a></li>
+          <li><a href="#contact" data-form="demo" data-i18n="fDemo">طلب عرض توضيحي</a></li>
+          <li><a href="#contact" data-form="quote" data-i18n="fQuote">طلب عرض سعر</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> <span data-i18n="coName">الشبكات الأربع المحدودة</span>. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span>
+      <span data-i18n="est">تأسست عام 2011</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/966504391011" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg></a>
+<button class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+{
+const CONFIG = {
+  formEndpoint: "", // ضع رابط Formspree هنا لاستقبال الطلبات على البريد مباشرة
+  emails: { contact: "info@4ntelecom.com", demo: "sales@4ntelecom.com", quote: "sales@4ntelecom.com" }
+};
+const EN = {{EN_DICT}};
+const AR_MSG = {msgOk:"شكرًا لك، تم إرسال طلبك وسنرد عليك خلال يوم عمل واحد.",msgMail:"تم فتح برنامج البريد والطلب جاهز، اضغط «إرسال» لإتمامه.",msgErr:"يُرجى تعبئة الحقول المحددة.",msgFail:"تعذّر الإرسال. تحقّق من الاتصال وحاول مجددًا، أو راسلنا عبر البريد الإلكتروني مباشرة."};
+
+let lang = "ar";
+try { lang = localStorage.getItem("4n-lang") || "ar"; } catch(e){}
+const t = k => lang === "en" ? EN[k] : AR_MSG[k];
+const heroTitle = document.getElementById("heroTitle");
+
+function splitWords(el){
+  const words = el.textContent.trim().split(/\s+/);
+  el.innerHTML = words.map((w,i)=>'<span class="w" style="animation-delay:'+(0.15+i*0.08).toFixed(2)+'s">'+w.replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</span>').join(" ");
+}
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.getElementById("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    if(el.dataset.ar === undefined) el.dataset.ar = el === heroTitle ? el.textContent : el.innerHTML;
+    const k = el.dataset.i18n;
+    el.innerHTML = lang === "en" && EN[k] ? EN[k] : el.dataset.ar;
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach(el=>{
+    if(el.dataset.arAlt === undefined) el.dataset.arAlt = el.alt;
+    el.alt = lang === "en" ? EN[el.dataset.i18nAlt] : el.dataset.arAlt;
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{
+    if(el.dataset.arPh === undefined) el.dataset.arPh = el.placeholder;
+    el.placeholder = lang === "en" ? EN[el.dataset.i18nPh] : el.dataset.arPh;
+  });
+  splitWords(heroTitle);
+  try { localStorage.setItem("4n-lang", lang); } catch(e){}
+}
+document.getElementById("langBtn").onclick = ()=>{ lang = lang === "ar" ? "en" : "ar"; applyLang(); };
+applyLang();
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// header shrink, back-to-top, parallax, active nav
+const hdr = document.getElementById("hdr"), totop = document.getElementById("totop"), par = document.getElementById("parallax");
+const links = [...document.querySelectorAll("nav.main a")];
+const sections = links.map(a=>document.querySelector(a.getAttribute("href")));
+function onScroll(){
+  const y = scrollY;
+  hdr.classList.toggle("scrolled", y > 40);
+  totop.classList.toggle("show", y > 700);
+  if(par && !reduce){ const r = par.parentElement.getBoundingClientRect(); par.style.transform = "translateY(" + (r.top * -0.18).toFixed(1) + "px)"; }
+  let cur = 0;
+  sections.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top < 140) cur = i; });
+  links.forEach((a,i)=>a.classList.toggle("active", i===cur));
+}
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+totop.onclick = ()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+
+// mobile menu
+const menuBtn = document.querySelector(".menu-btn"), nav = document.getElementById("nav");
+menuBtn.onclick = ()=>{ const o = nav.classList.toggle("open"); menuBtn.setAttribute("aria-expanded", o); };
+links.forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded",false)}));
+
+// reveal + counters + steps
+const io = new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(!e.isIntersecting) return;
+    const el = e.target; el.classList.add("in"); io.unobserve(el);
+    el.querySelectorAll(".count").forEach(c=>{
+      const to = +c.dataset.to; if(reduce){ c.textContent = to; return; }
+      const t0 = performance.now(), dur = 1600;
+      const step = now=>{ const p = Math.min(1,(now-t0)/dur); c.textContent = Math.round(to*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+  });
+},{threshold:.18});
+document.querySelectorAll("[data-reveal],.svc-media,#steps").forEach(el=>io.observe(el));
+
+// hero video: keep playing; fall back to poster
+const vid = document.getElementById("heroVid");
+if(reduce){ vid.removeAttribute("autoplay"); vid.pause(); }
+else { const pr = vid.play(); if(pr && pr.catch) pr.catch(()=>{}); }
+
+// hero network canvas (animated signal nodes)
+const cv = document.getElementById("net"), ctx = cv.getContext("2d");
+let W=0,H=0,pts=[];
+function size(){ const r = cv.getBoundingClientRect(); const d = Math.min(devicePixelRatio||1,2); W=r.width; H=r.height; cv.width=W*d; cv.height=H*d; ctx.setTransform(d,0,0,d,0,0);
+  const n = Math.round(Math.min(70, W*H/22000)); pts = Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})); }
+const ro = new ResizeObserver(size); ro.observe(cv);
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  for(const p of pts){ p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>W) p.vx*=-1; if(p.y<0||p.y>H) p.vy*=-1; }
+  for(let i=0;i<pts.length;i++){ for(let j=i+1;j<pts.length;j++){
+    const a=pts[i],b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;
+    if(d<16000){ ctx.strokeStyle="rgba(172,188,53,"+(0.5*(1-d/16000)).toFixed(3)+")"; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); } } }
+  ctx.fillStyle="#ACBC35"; for(const p of pts){ ctx.beginPath(); ctx.arc(p.x,p.y,1.8,0,6.283); ctx.fill(); }
+  if(!reduce) requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+
+// form tabs
+const fbtns = [...document.querySelectorAll('.form-tabs [role="tab"]')];
+function selectForm(b){ fbtns.forEach(x=>{ const on=x===b; x.setAttribute("aria-selected",on); x.tabIndex=on?0:-1; document.getElementById(x.getAttribute("aria-controls")).hidden=!on; }); }
+fbtns.forEach((b,i)=>{ b.addEventListener("click",()=>selectForm(b));
+  b.addEventListener("keydown",e=>{ const rtl=document.dir==="rtl"; let d=0;
+    if(e.key===(rtl?"ArrowLeft":"ArrowRight")) d=1; if(e.key===(rtl?"ArrowRight":"ArrowLeft")) d=-1;
+    if(d){ e.preventDefault(); const n=fbtns[(i+d+fbtns.length)%fbtns.length]; selectForm(n); n.focus(); } }); });
+document.querySelectorAll("[data-form]").forEach(a=>a.addEventListener("click",()=>{
+  selectForm(document.getElementById("ft-"+a.dataset.form));
+  const svc = a.dataset.svc;
+  if(svc){ if(a.dataset.form==="demo") document.getElementById("d-svc").value = svc;
+    else document.querySelectorAll('#q-checks input').forEach(c=>{ if(c.value===svc) c.checked = true; }); }
+}));
+
+// forms
+document.querySelectorAll("form.form-pane").forEach(form=>{
+  form.addEventListener("submit", async e=>{
+    e.preventDefault();
+    const msg = form.querySelector(".form-msg"); let ok = true;
+    form.querySelectorAll("[required]").forEach(f=>{
+      const bad = !f.value.trim() || (f.type==="email" && !/^\S+@\S+\.\S+$/.test(f.value));
+      f.closest(".field").classList.toggle("invalid", bad); if(bad) ok = false;
+    });
+    if(!ok){ msg.className="form-msg err"; msg.textContent=t("msgErr"); form.querySelector(".invalid input,.invalid textarea,.invalid select").focus(); return; }
+    const data = new FormData(form), kind = form.dataset.kind;
+    const titles = {contact:"Contact request",demo:"Demo request",quote:"Quote request"};
+    if(CONFIG.formEndpoint){
+      data.append("_subject","4N Telecom — "+titles[kind]); data.append("request_type",kind);
+      try{ const r = await fetch(CONFIG.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}}); if(!r.ok) throw 0;
+        form.reset(); msg.className="form-msg ok"; msg.textContent=t("msgOk"); }
+      catch(_){ msg.className="form-msg err"; msg.textContent=t("msgFail"); }
+    } else {
+      const lines=[]; for(const [k,v] of data.entries()) if(String(v).trim()) lines.push(k+": "+v);
+      location.href = "mailto:"+CONFIG.emails[kind]+"?subject="+encodeURIComponent("4N Telecom — "+titles[kind])+"&body="+encodeURIComponent(lines.join("\n"));
+      msg.className="form-msg ok"; msg.textContent=t("msgMail");
+    }
+  });
+  form.addEventListener("input",e=>{ const f=e.target.closest(".field"); if(f) f.classList.remove("invalid"); });
+});
+}
+</script>
+</body>
+</html>
