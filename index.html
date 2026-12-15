@@ -104,7 +104,6 @@ header.compact .bar .btn-olive{display:none}
       <a href="#enterprise" data-i18n="n2">الشبكات المؤسسية</a>
       <a href="#infra" data-i18n="n3">الشبكات والأبراج</a>
       <a href="#cloud" data-i18n="n4">السحابة ومراكز البيانات</a>
-      <a href="#clients" data-i18n="n5">يثقون بنا</a>
       <a href="#about" data-i18n="n6">من نحن</a>
       <a href="#contact" data-i18n="n7">تواصل معنا</a>
     </nav>
@@ -339,52 +338,6 @@ header.compact .bar .btn-olive{display:none}
       <p data-i18n="worldP">من المدن إلى المواقع النائية، عبر الروابط اللاسلكية والأقمار الصناعية والشبكات الخلوية.</p>
     </div>
     <a class="btn" href="#contact" data-form="quote" data-i18n="ctaQuote">اطلب عرض سعر</a>
-  </div>
-</section>
-
-<!-- ============ CLIENTS ============ -->
-<style>
-#clients{background:var(--paper)}
-.cl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
-.cl-head .head{margin-bottom:0}
-.cl-nav{display:flex;gap:10px}
-.cl-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
-.cl-nav button:hover{background:var(--olive);color:#fff;border-color:var(--olive)}
-.cl-nav svg{width:20px;height:20px;stroke:currentColor}
-[dir="rtl"] .cl-nav svg{transform:scaleX(-1)}
-.cl-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 2px 18px;scrollbar-width:none}
-.cl-track::-webkit-scrollbar{display:none}
-.cl-card{flex:0 0 calc((100% - 60px)/4);scroll-snap-align:start;background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
-.cl-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,26,24,.12);border-color:var(--lime)}
-.cl-logo{width:100%;height:96px;display:grid;place-items:center;background:#fff;border-radius:12px}
-.cl-logo img{max-height:64px;max-width:80%;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .35s,opacity .35s}
-.cl-card:hover .cl-logo img{filter:none;opacity:1}
-.cl-logo .ph{width:64px;height:64px;border-radius:50%;background:#f1f4e0;color:var(--olive);display:grid;place-items:center;font-weight:700;font-size:1.3rem}
-.cl-card b{font-size:1.05rem}
-.cl-card .sec{font-size:.85rem;color:var(--olive-deep);background:#f1f4e0;padding:4px 12px;border-radius:999px}
-.cl-dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
-.cl-dots button{width:9px;height:9px;padding:0;border-radius:999px;border:0;background:var(--line);cursor:pointer;transition:width .3s,background .3s}
-.cl-dots button[aria-current="true"]{width:26px;background:var(--olive)}
-.cl-note{text-align:center;color:var(--ink-2);font-size:.85rem;margin-top:16px}
-@media (max-width:980px){.cl-card{flex-basis:calc((100% - 20px)/2)}}
-@media (max-width:560px){.cl-card{flex-basis:82%}}
-</style>
-<section class="block" id="clients" aria-labelledby="clientsT">
-  <div class="wrap">
-    <div class="cl-head" data-reveal>
-      <div class="head">
-        <p class="eyebrow" style="color:var(--olive)"><i aria-hidden="true"></i><span data-i18n="clEyebrow">عملاؤنا</span></p>
-        <h2 id="clientsT" data-i18n="clientsT">يثقون بنا</h2>
-        <p data-i18n="clientsP">جهات وشركات من قطاعات مختلفة اختارت الشبكات الأربع شريكًا لبنيتها التقنية.</p>
-      </div>
-      <div class="cl-nav">
-        <button type="button" id="clPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-        <button type="button" id="clNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
-    <div class="cl-track" id="clTrack" tabindex="0" aria-label="Clients"></div>
-    <div class="cl-dots" id="clDots"></div>
-    <p class="cl-note" id="clNote" data-i18n="clNote">بطاقات تجريبية — ستُستبدل بأسماء العملاء وشعاراتهم.</p>
   </div>
 </section>
 
@@ -772,55 +725,6 @@ function draw(){
   if(!reduce) requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);
-
-// clients carousel — edit this list: name/sector in Arabic & English, logo file in img/clients/
-const CLIENTS = [
-  {ar:"اسم العميل",en:"Client name",secAr:"القطاع الحكومي",secEn:"Government",logo:"",sample:true},
-  {ar:"اسم العميل",en:"Client name",secAr:"الاتصالات",secEn:"Telecom",logo:"",sample:true},
-  {ar:"اسم العميل",en:"Client name",secAr:"الضيافة والفنادق",secEn:"Hospitality",logo:"",sample:true},
-  {ar:"اسم العميل",en:"Client name",secAr:"النفط والطاقة",secEn:"Oil & energy",logo:"",sample:true},
-  {ar:"اسم العميل",en:"Client name",secAr:"التعليم",secEn:"Education",logo:"",sample:true},
-  {ar:"اسم العميل",en:"Client name",secAr:"الصحة",secEn:"Healthcare",logo:"",sample:true},
-];
-const clTrack = document.getElementById("clTrack"), clDots = document.getElementById("clDots");
-const escH = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function renderClients(){
-  const en = lang==="en";
-  clTrack.innerHTML = CLIENTS.map((c,i)=>{
-    const name = en ? c.en : c.ar, sec = en ? c.secEn : c.secAr;
-    const logo = c.logo ? '<img src="'+escH(c.logo)+'" alt="'+escH(name)+'" loading="lazy">' : '<span class="ph" aria-hidden="true">'+(i+1)+'</span>';
-    return '<article class="cl-card"><div class="cl-logo">'+logo+'</div><b>'+escH(name)+'</b><span class="sec">'+escH(sec)+'</span></article>';
-  }).join("");
-  clDots.innerHTML = CLIENTS.map((_,i)=>'<button type="button" aria-label="'+(i+1)+'"></button>').join("");
-  [...clDots.children].forEach((d,i)=>d.onclick=()=>goClient(i));
-  document.getElementById("clNote").hidden = !CLIENTS.some(c=>c.sample);
-  markDot();
-}
-let clIdx = 0;
-function goClient(i){
-  const cards = clTrack.children; if(!cards.length) return;
-  clIdx = (i + cards.length) % cards.length;
-  const card = cards[clIdx], tr = clTrack.getBoundingClientRect(), r = card.getBoundingClientRect();
-  const delta = document.dir==="rtl" ? r.right - tr.right : r.left - tr.left;
-  clTrack.scrollBy({left: delta, behavior: reduce?"auto":"smooth"});
-  markDot();
-}
-function markDot(){ [...clDots.children].forEach((d,i)=>d.setAttribute("aria-current", i===clIdx)); }
-clTrack.addEventListener("scroll",()=>{
-  const cards=[...clTrack.children]; if(!cards.length) return;
-  const tr = clTrack.getBoundingClientRect(); let best=0, bd=1e9;
-  cards.forEach((c,i)=>{ const r=c.getBoundingClientRect(); const d=Math.abs((document.dir==="rtl"? tr.right-r.right : r.left-tr.left)); if(d<bd){bd=d;best=i;} });
-  clIdx=best; markDot();
-},{passive:true});
-document.getElementById("clNext").onclick=()=>goClient(clIdx+1);
-document.getElementById("clPrev").onclick=()=>goClient(clIdx-1);
-clTrack.addEventListener("keydown",e=>{ const rtl=document.dir==="rtl";
-  if(e.key===(rtl?"ArrowLeft":"ArrowRight")){e.preventDefault();goClient(clIdx+1);} if(e.key===(rtl?"ArrowRight":"ArrowLeft")){e.preventDefault();goClient(clIdx-1);} });
-let clTimer=null, clHover=false;
-clTrack.parentElement.addEventListener("mouseenter",()=>clHover=true); clTrack.parentElement.addEventListener("mouseleave",()=>clHover=false);
-if(!reduce) clTimer=setInterval(()=>{ if(!clHover && !document.hidden){ const maxed = Math.abs(clTrack.scrollLeft) + clTrack.clientWidth >= clTrack.scrollWidth - 4; goClient(maxed ? 0 : clIdx+1); } },3800);
-renderClients();
-document.getElementById("langBtn").addEventListener("click",()=>{ renderClients(); clTrack.scrollLeft=0; clIdx=0; markDot(); });
 
 // form tabs
 const fbtns = [...document.querySelectorAll('.form-tabs [role="tab"]')];
