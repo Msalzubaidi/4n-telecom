@@ -21,7 +21,7 @@ SERVICES = [
          "Dedicated business internet with guaranteed speeds and clear service-level agreements, for a single office or dozens of branches. If your connection is slow or unstable, we find the cause and fix it."),
   items=[("دمج خطوط الإنترنت (Bandwidth Bonding)","عدة خطوط تعمل معًا كاتصال واحد أسرع وأكثر ثباتًا","Bandwidth bonding","Several lines combined into one faster, more stable connection"),
          ("موازنة الأحمال (Load Balancing)","توزيع حركة البيانات بحيث لا يتعطّل أي جهاز","Load balancing","Traffic distributed so no single device is overloaded"),
-         ("موجّهات الجيلين الثالث والرابع (3G/4G)","اتصال بالإنترنت في أي موقع تتوفر فيه تغطية خلوية","3G / 4G routers","Internet access anywhere with cellular coverage"),
+         ("موجّهات الجيل الرابع (4G)","اتصال بالإنترنت في أي موقع تتوفر فيه تغطية خلوية","4G routers","Internet access anywhere with cellular coverage"),
          ("نقاط الواي فاي العامة وللمؤسسات","الفنادق والمراكز التجارية والمطارات والمكاتب","Public & enterprise Wi-Fi hotspots","Hotels, shopping malls, airports and offices")],
   cta="quote"),
  dict(id="enterprise", img="dish", alt=("هوائي اتصال لاسلكي","Wireless antenna"),
