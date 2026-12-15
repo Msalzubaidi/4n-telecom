@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الشبكات الأربع المحدودة | 4N Telecom</title>
 <meta name="claude:search" content="A bilingual Arabic and English company website for a Saudi wireless telecom and IT solutions firm. Visitors watch a looping tower video hero, browse four service categories shown directly in the menu, see animated counters and a moving partners strip, and send contact, demo or quote requests. Olive green and charcoal look with the company logo. Corporate landing page.">
-<meta name="description" content="الشبكات الأربع المحدودة (4N Telecom) — حلول الإنترنت، الشبكات والبنية التحتية وأبراج الاتصالات، الخوادم والحوسبة السحابية ومراكز البيانات، والأمن السيبراني في المملكة العربية السعودية منذ 2011.">
+<meta name="description" content="الشبكات الأربع المحدودة (4N Telecom) — حلول الإنترنت، الشبكات والبنية التحتية وأبراج الاتصالات، والخوادم والحوسبة السحابية ومراكز البيانات في المملكة العربية السعودية منذ 2011.">
 {{FAVICON}}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,7 +95,6 @@ nav.main a.active{color:var(--olive)}
       <a href="#enterprise" data-i18n="t5s">الشبكات المؤسسية</a>
       <a href="#infra" data-i18n="t2s">الشبكات والأبراج</a>
       <a href="#cloud" data-i18n="t3n">السحابة ومراكز البيانات</a>
-      <a href="#security" data-i18n="t4">الأمن السيبراني</a>
       <a href="#clients" data-i18n="navClients">يثقون بنا</a>
       <a href="#about" data-i18n="navAbout">من نحن</a>
       <a href="#contact" data-i18n="navContact">تواصل معنا</a>
@@ -127,7 +126,7 @@ nav.main a.active{color:var(--olive)}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 /* category tiles overlapping hero */
 .cats{position:relative;z-index:5;margin-top:-90px}
-.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .cats a{padding:24px 20px!important}
 .cats a{display:flex;flex-direction:column;gap:12px;height:100%;padding:26px 24px;background:var(--paper);border-radius:var(--r);text-decoration:none;color:var(--ink);box-shadow:0 18px 40px rgba(20,26,24,.12);border-bottom:4px solid transparent;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
 .cats a:hover{transform:translateY(-8px);border-color:var(--lime);box-shadow:0 26px 50px rgba(20,26,24,.18)}
@@ -136,7 +135,6 @@ nav.main a.active{color:var(--olive)}
 .cats .ico svg{width:28px;height:28px;stroke:currentColor}
 .cats b{font-size:1.08rem}
 .cats small{color:var(--ink-2);font-size:.9rem;line-height:1.6}
-@media (max-width:1100px){.cats ul{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:980px){.cats ul{grid-template-columns:1fr 1fr}.scroll-cue{display:none}}
 @media (max-width:560px){.cats ul{grid-template-columns:1fr}.cats{margin-top:-60px}.hero .wrap{padding-block:70px 110px}}
 </style>
@@ -162,7 +160,6 @@ nav.main a.active{color:var(--olive)}
     <li data-reveal style="transition-delay:.05s"><a href="#enterprise"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="9" y="2.5" width="6" height="5" rx="1"/><rect x="2.5" y="16.5" width="6" height="5" rx="1"/><rect x="15.5" y="16.5" width="6" height="5" rx="1"/><path d="M12 7.5v4.5M5.5 16.5V12h13v4.5"/></svg></span><b data-i18n="t5s">الشبكات المؤسسية</b><small data-i18n="c5">شبكات سلكية ولاسلكية ذكية لمقرّات العمل.</small></a></li>
     <li data-reveal style="transition-delay:.1s"><a href="#infra"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 6 8 21M12 6l4 15M9.3 16h5.4M10.3 11.5h3.4"/><path d="M8 4.5a6 6 0 0 1 8 0M5.5 2.5a10 10 0 0 1 13 0"/></svg></span><b data-i18n="t2s">الشبكات والأبراج</b><small data-i18n="c2">روابط لاسلكية بين المواقع وأبراج اتصالات.</small></a></li>
     <li data-reveal style="transition-delay:.2s"><a href="#cloud"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="3" width="16" height="6" rx="1.5"/><rect x="4" y="11" width="16" height="6" rx="1.5"/><path d="M8 6h.01M8 14h.01M8 21h8"/></svg></span><b data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</b><small data-i18n="c3">خوادم وتخزين وسحابة، مع خطط للتعافي.</small></a></li>
-    <li data-reveal style="transition-delay:.3s"><a href="#security"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b data-i18n="t4">الأمن السيبراني</b><small data-i18n="c4">حماية ومراقبة على مدار الساعة.</small></a></li>
   </ul>
 </div>
 
@@ -180,7 +177,7 @@ nav.main a.active{color:var(--olive)}
   <div class="wrap">
     <ul>
       <li data-reveal><b><span class="count" data-to="15">0</span>+</b><span data-i18n="s1">عامًا من الخبرة منذ 2011</span></li>
-      <li data-reveal style="transition-delay:.1s"><b><span class="count" data-to="5">0</span></b><span data-i18n="s2">مجالات خدمة متكاملة</span></li>
+      <li data-reveal style="transition-delay:.1s"><b><span class="count" data-to="4">0</span></b><span data-i18n="s2">مجالات خدمة متكاملة</span></li>
       <li data-reveal style="transition-delay:.2s"><b><span class="count" data-to="9">0</span>+</b><span data-i18n="s3">شركاء تقنيون عالميون</span></li>
       <li data-reveal style="transition-delay:.3s"><b>EMEA</b><span data-i18n="s4">مشاريع في الشرق الأوسط وأوروبا وأفريقيا</span></li>
     </ul>
@@ -220,7 +217,7 @@ nav.main a.active{color:var(--olive)}
       <div class="story" data-reveal>
         <p class="eyebrow" style="color:var(--olive)"><i aria-hidden="true"></i><span data-i18n="aboutEyebrow">من نحن</span></p>
         <h2 data-i18n="aboutTitle">شريك تقني واحد لبنيتك الرقمية كاملة</h2>
-        <p style="margin-top:20px" data-i18n="about1">تأسست الشبكات الأربع المحدودة (4N Telecom) عام 2011، ويقع مقرّها في المملكة العربية السعودية. نقدّم منتجات وحلول الاتصال اللاسلكي والشبكات لعملائنا في الشرق الأوسط وأوروبا وأفريقيا، وقد توسّعت خدماتنا لتشمل البنية التحتية وأبراج الاتصالات، والخوادم ومراكز البيانات، والأمن السيبراني.</p>
+        <p style="margin-top:20px" data-i18n="about1">تأسست الشبكات الأربع المحدودة (4N Telecom) عام 2011، ويقع مقرّها في المملكة العربية السعودية. نقدّم منتجات وحلول الاتصال اللاسلكي والشبكات لعملائنا في الشرق الأوسط وأوروبا وأفريقيا، وقد توسّعت خدماتنا لتشمل البنية التحتية وأبراج الاتصالات، والخوادم ومراكز البيانات.</p>
         <p data-i18n="about2">نحن مزوّد حلول متكامل: نصمّم الشبكة ونركّبها ونشغّلها، ونواصل دعمها بعد التسليم. نخدم الشركات والجهات الحكومية والبلديات ومزوّدي الخدمة في تطبيقات متعددة، منها البث والفيديو والمراقبة والمعاملات الإلكترونية وربط شبكات الإنترنت والإنترانت.</p>
         <div class="vm">
           <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/></svg><span data-i18n="visionT">رؤيتنا</span></h3><p data-i18n="visionP">أن نكون الشريك التقني الأكثر موثوقية في المنطقة في بناء بنية رقمية متصلة وآمنة وقابلة للتوسّع.</p></div>
@@ -510,7 +507,6 @@ textarea{min-height:120px;resize:vertical}
             <option value="enterprise" data-i18n="t5">الشبكات المؤسسية والتنقل اللاسلكي</option>
             <option value="infra" data-i18n="t2">الشبكات والبنية التحتية والأبراج</option>
             <option value="cloud" data-i18n="t3">الخوادم والحوسبة السحابية ومراكز البيانات</option>
-            <option value="security" data-i18n="t4">الأمن السيبراني</option>
           </select>
         </div>
         <div class="row">
@@ -536,7 +532,6 @@ textarea{min-height:120px;resize:vertical}
             <label><input type="checkbox" name="services" value="enterprise"><span data-i18n="t5s">الشبكات المؤسسية</span></label>
             <label><input type="checkbox" name="services" value="infra"><span data-i18n="t2s">الشبكات والأبراج</span></label>
             <label><input type="checkbox" name="services" value="cloud"><span data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</span></label>
-            <label><input type="checkbox" name="services" value="security"><span data-i18n="t4">الأمن السيبراني</span></label>
           </div>
         </div>
         <div class="row">
@@ -586,7 +581,6 @@ footer a:hover{color:var(--lime)}
           <li><a href="#enterprise" data-i18n="t5s">الشبكات المؤسسية</a></li>
           <li><a href="#infra" data-i18n="t2s">الشبكات والأبراج</a></li>
           <li><a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a></li>
-          <li><a href="#security" data-i18n="t4">الأمن السيبراني</a></li>
         </ul>
       </div>
       <div>
