@@ -80,7 +80,7 @@ for i,s in enumerate(SERVICES):
 </section>''')
 
 EN.update({
- "skip":"Skip to content","menu":"Menu","navHome":"Home","navAbout":"About us","navContact":"Contact us","navServices":"Our services",
+ "skip":"Skip to content","menu":"Menu","navHome":"Home","navAbout":"About us","n1":"Internet","n2":"Enterprise","n3":"Networks & towers","n4":"Cloud & data centers","n5":"Clients","n6":"About","n7":"Contact","navContact":"Contact us","navServices":"Our services",
  "topLoc":"Kingdom of Saudi Arabia","ctaQuote":"Request a quote","ctaDemo":"Request a demo","ctaServices":"Explore our services",
  "since":"Delivering internet and telecom solutions for over 15 years",
  "heroTitle":"Reliable wireless connectivity and complete infrastructure, from the tower to the cloud",
