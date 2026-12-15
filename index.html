@@ -66,11 +66,12 @@ section.block{padding:110px 0}
 .lang:hover{background:#2c3531}
 header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
 header.top.scrolled{box-shadow:0 8px 24px rgba(28,35,33,.08)}
-.bar{display:flex;align-items:center;gap:16px;height:76px;max-width:1320px}
-.topbar .wrap{max-width:1320px}
+.bar{display:flex;align-items:center;gap:16px;height:76px;max-width:1480px}
+.topbar .wrap{max-width:1480px}
+.bar .btn-olive{flex:none;margin-inline-start:auto;padding:9px 18px;font-size:.88rem;border-radius:7px}
 .brand{flex:none}
 .brand .logo{height:50px;width:auto}
-nav.main{margin-inline-start:auto;display:flex;align-items:center;gap:2px}
+nav.main{flex:1;display:flex;align-items:center;justify-content:center;gap:4px;padding-inline:12px}
 nav.main a{position:relative;flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;font-weight:600;font-size:.95rem;white-space:nowrap}
 nav.main a::after{content:"";position:absolute;inset-inline:12px;bottom:4px;height:2px;background:var(--lime);transform:scaleX(0);transition:transform .3s var(--ease)}
 nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
@@ -82,6 +83,7 @@ header.compact nav.main.open{display:flex}
 header.compact nav.main a{padding:14px 4px;border-bottom:1px solid #eef1ea;font-size:1rem}
 header.compact nav.main a::after{display:none}
 header.compact .menu-btn{display:block}
+header.compact nav.main{flex:none;justify-content:flex-start;padding-inline:24px}
 header.compact .bar .btn-olive{display:none}
 @media (max-width:640px){.topbar .loc,.topbar .mail{display:none}.brand .logo{height:42px}}
 </style>
@@ -727,7 +729,7 @@ function fitNav(){
   hdr.classList.remove("compact"); nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded",false);
   const cta = bar.querySelector(".btn-olive"), brand = bar.querySelector(".brand");
   const cs = getComputedStyle(bar), room = bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-  const need = brand.offsetWidth + links.reduce((t,a)=>t + a.offsetWidth, 0) + cta.offsetWidth + 16*2 + 12;
+  const need = brand.offsetWidth + links.reduce((t,a)=>t + a.offsetWidth, 0) + 4*(links.length-1) + 24 + cta.offsetWidth + 16*2 + 8;
   if(need > room) hdr.classList.add("compact");
 }
 fitNav(); addEventListener("resize", fitNav);
