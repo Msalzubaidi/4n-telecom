@@ -59,10 +59,8 @@ section.block{padding:110px 0}
 .lang:hover{background:#2c3531}
 header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
 header.top.scrolled{box-shadow:0 8px 24px rgba(28,35,33,.08)}
-.bar{display:flex;align-items:center;gap:16px;height:80px;transition:height .3s}
-header.scrolled .bar{height:68px}
-.brand .logo{height:52px;width:auto;transition:height .3s}
-header.scrolled .brand .logo{height:44px}
+.bar{display:flex;align-items:center;gap:16px;height:76px}
+.brand .logo{height:50px;width:auto}
 nav.main{margin-inline-start:auto;display:flex;align-items:center;gap:2px}
 nav.main a{position:relative;color:var(--ink);text-decoration:none;padding:10px 9px;font-weight:600;font-size:.92rem;white-space:nowrap}
 nav.main a::after{content:"";position:absolute;inset-inline:11px;bottom:4px;height:2px;background:var(--lime);transform:scaleX(0);transition:transform .3s var(--ease)}
@@ -110,7 +108,7 @@ nav.main a.active{color:var(--olive)}
 <!-- ============ HERO ============ -->
 <style>
 .hero{position:relative;min-height:calc(100svh - 120px);display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night)}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:translateZ(0)}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(15,20,18,.9) 0%,rgba(15,20,18,.7) 45%,rgba(15,20,18,.25) 100%)}
 [dir="ltr"] .hero::before{background:linear-gradient(90deg,rgba(15,20,18,.9) 0%,rgba(15,20,18,.7) 45%,rgba(15,20,18,.25) 100%)}
 .hero canvas{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;opacity:.55}
@@ -344,7 +342,7 @@ nav.main a.active{color:var(--olive)}
 <!-- ============ PROBLEM BAND ============ -->
 <style>
 .prob{position:relative;color:#fff;padding:120px 0;overflow:hidden;background:var(--night)}
-.prob .bg{position:absolute;inset:-15% 0;background:url('img/towers-night.webp') center/cover no-repeat;will-change:transform}
+.prob .bg{position:absolute;inset:-15% 0;background:url('img/towers-night.webp') center/cover no-repeat;will-change:transform;transform:translate3d(0,0,0);backface-visibility:hidden}
 .prob::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(15,20,18,.94),rgba(15,20,18,.55))}
 [dir="ltr"] .prob::before{background:linear-gradient(90deg,rgba(15,20,18,.94),rgba(15,20,18,.55))}
 .prob .wrap{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
@@ -660,16 +658,18 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hdr = document.getElementById("hdr"), totop = document.getElementById("totop"), par = document.getElementById("parallax");
 const links = [...document.querySelectorAll("nav.main a")];
 const sections = links.map(a=>document.querySelector(a.getAttribute("href")));
-function onScroll(){
+let ticking = false;
+function onScroll(){ if(ticking) return; ticking = true; requestAnimationFrame(()=>{ ticking = false; update(); }); }
+function update(){
   const y = scrollY;
   hdr.classList.toggle("scrolled", y > 40);
   totop.classList.toggle("show", y > 700);
-  if(par && !reduce){ const r = par.parentElement.getBoundingClientRect(); par.style.transform = "translateY(" + (r.top * -0.18).toFixed(1) + "px)"; }
+  if(par && !reduce){ const r = par.parentElement.getBoundingClientRect(); par.style.transform = "translate3d(0," + (r.top * -0.18).toFixed(2) + "px,0)"; }
   let cur = 0, best = -Infinity;
   sections.forEach((s,i)=>{ if(!s) return; const t = s.getBoundingClientRect().top; if(t < 140 && t > best){ best = t; cur = i; } });
   links.forEach((a,i)=>a.classList.toggle("active", i===cur));
 }
-addEventListener("scroll", onScroll, {passive:true}); onScroll();
+addEventListener("scroll", onScroll, {passive:true}); update();
 totop.onclick = ()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"});
 
 // mobile menu
