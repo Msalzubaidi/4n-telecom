@@ -59,18 +59,18 @@ section.block{padding:110px 0}
 .lang:hover{background:#2c3531}
 header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
 header.top.scrolled{box-shadow:0 8px 24px rgba(28,35,33,.08)}
-.bar{display:flex;align-items:center;gap:20px;height:80px;transition:height .3s}
+.bar{display:flex;align-items:center;gap:16px;height:80px;transition:height .3s}
 header.scrolled .bar{height:68px}
 .brand .logo{height:52px;width:auto;transition:height .3s}
 header.scrolled .brand .logo{height:44px}
 nav.main{margin-inline-start:auto;display:flex;align-items:center;gap:2px}
-nav.main a{position:relative;color:var(--ink);text-decoration:none;padding:10px 11px;font-weight:600;font-size:.93rem;white-space:nowrap}
+nav.main a{position:relative;color:var(--ink);text-decoration:none;padding:10px 9px;font-weight:600;font-size:.92rem;white-space:nowrap}
 nav.main a::after{content:"";position:absolute;inset-inline:11px;bottom:4px;height:2px;background:var(--lime);transform:scaleX(0);transition:transform .3s var(--ease)}
 nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
 nav.main a.active{color:var(--olive)}
 .menu-btn{display:none;margin-inline-start:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer}
 .menu-btn[aria-expanded="true"]{background:var(--ink);color:#fff}
-@media (max-width:1180px){
+@media (max-width:1320px){
   nav.main{display:none;position:absolute;top:100%;inset-inline:0;background:var(--paper);flex-direction:column;align-items:stretch;padding:10px 24px 18px;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(28,35,33,.1)}
   nav.main.open{display:flex}
   nav.main a{padding:13px 4px;border-bottom:1px solid #eef1ea}
@@ -98,6 +98,7 @@ nav.main a.active{color:var(--olive)}
       <a href="#infra" data-i18n="t2s">الشبكات والأبراج</a>
       <a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a>
       <a href="#security" data-i18n="t4">الأمن السيبراني</a>
+      <a href="#clients" data-i18n="navClients">يثقون بنا</a>
       <a href="#about" data-i18n="navAbout">من نحن</a>
       <a href="#contact" data-i18n="navContact">تواصل معنا</a>
     </nav>
@@ -144,7 +145,7 @@ nav.main a.active{color:var(--olive)}
   <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" aria-hidden="true"><source src="img/hero.mp4" type="video/mp4"></video>
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <p class="eyebrow"><i aria-hidden="true"></i><span data-i18n="since">أكثر من 15 عامًا من الخبرة في الاتصالات وتقنية المعلومات</span></p>
+    <p class="eyebrow"><i aria-hidden="true"></i><span data-i18n="since">نقدّم حلول الإنترنت والاتصالات منذ أكثر من 15 عامًا</span></p>
     <h1 id="heroTitle" data-i18n="heroTitle">اتصال لاسلكي موثوق وبنية تحتية متكاملة، من البرج إلى السحابة</h1>
     <p class="lead" data-i18n="heroLead">شريكك التقني المتكامل: نصمّم بنيتك التقنية، وننفّذها، ونتولّى تشغيلها وحمايتها.</p>
     <div class="ctas">
@@ -268,6 +269,75 @@ nav.main a.active{color:var(--olive)}
 </style>
 {{SERVICES}}
 
+<!-- ============ WORLDWIDE STRIP ============ -->
+<style>
+.world{background:var(--olive);color:#fff;overflow:hidden}
+.world .wrap{display:flex;align-items:center;gap:22px;padding-block:34px}
+.world .globe{flex:none;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center}
+.world .globe svg{width:34px;height:34px;color:var(--lime);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.world h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.world p{color:#e4ead0;margin-top:4px}
+.world .btn{margin-inline-start:auto;background:#fff;color:var(--olive-deep)}
+@media (max-width:760px){.world .wrap{flex-wrap:wrap}.world .btn{margin-inline-start:0}}
+</style>
+<section class="world" aria-labelledby="worldT">
+  <div class="wrap" data-reveal>
+    <span class="globe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 5-4 13 0 18M12 3c4 5 4 13 0 18"/></svg></span>
+    <div>
+      <h2 id="worldT" data-i18n="worldT">نوصل خدمات الاتصالات إلى أي مكان في العالم</h2>
+      <p data-i18n="worldP">من المدن إلى المواقع النائية، عبر الروابط اللاسلكية والأقمار الصناعية والشبكات الخلوية.</p>
+    </div>
+    <a class="btn" href="#contact" data-form="quote" data-i18n="ctaQuote">اطلب عرض سعر</a>
+  </div>
+</section>
+
+<!-- ============ CLIENTS ============ -->
+<style>
+#clients{background:var(--paper)}
+.cl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.cl-head .head{margin-bottom:0}
+.cl-nav{display:flex;gap:10px}
+.cl-nav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.cl-nav button:hover{background:var(--olive);color:#fff;border-color:var(--olive)}
+.cl-nav svg{width:20px;height:20px;stroke:currentColor}
+[dir="rtl"] .cl-nav svg{transform:scaleX(-1)}
+.cl-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 2px 18px;scrollbar-width:none}
+.cl-track::-webkit-scrollbar{display:none}
+.cl-card{flex:0 0 calc((100% - 60px)/4);scroll-snap-align:start;background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.cl-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,26,24,.12);border-color:var(--lime)}
+.cl-logo{width:100%;height:96px;display:grid;place-items:center;background:#fff;border-radius:12px}
+.cl-logo img{max-height:64px;max-width:80%;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .35s,opacity .35s}
+.cl-card:hover .cl-logo img{filter:none;opacity:1}
+.cl-logo .ph{width:64px;height:64px;border-radius:50%;background:#f1f4e0;color:var(--olive);display:grid;place-items:center;font-weight:700;font-size:1.3rem}
+.cl-card b{font-size:1.05rem}
+.cl-card .sec{font-size:.85rem;color:var(--olive-deep);background:#f1f4e0;padding:4px 12px;border-radius:999px}
+.cl-dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.cl-dots button{width:9px;height:9px;padding:0;border-radius:999px;border:0;background:var(--line);cursor:pointer;transition:width .3s,background .3s}
+.cl-dots button[aria-current="true"]{width:26px;background:var(--olive)}
+.cl-note{text-align:center;color:var(--ink-2);font-size:.85rem;margin-top:16px}
+@media (max-width:980px){.cl-card{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:560px){.cl-card{flex-basis:82%}}
+</style>
+<section class="block" id="clients" aria-labelledby="clientsT">
+  <div class="wrap">
+    <div class="cl-head" data-reveal>
+      <div class="head">
+        <p class="eyebrow" style="color:var(--olive)"><i aria-hidden="true"></i><span data-i18n="clEyebrow">عملاؤنا</span></p>
+        <h2 id="clientsT" data-i18n="clientsT">يثقون بنا</h2>
+        <p data-i18n="clientsP">جهات وشركات من قطاعات مختلفة اختارت الشبكات الأربع شريكًا لبنيتها التقنية.</p>
+      </div>
+      <div class="cl-nav">
+        <button type="button" id="clPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="clNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="cl-track" id="clTrack" tabindex="0" aria-label="Clients"></div>
+    <div class="cl-dots" id="clDots"></div>
+    <p class="cl-note" id="clNote" data-i18n="clNote">بطاقات تجريبية — ستُستبدل بأسماء العملاء وشعاراتهم.</p>
+  </div>
+</section>
+
 <!-- ============ PROBLEM BAND ============ -->
 <style>
 .prob{position:relative;color:#fff;padding:120px 0;overflow:hidden;background:var(--night)}
@@ -280,7 +350,9 @@ nav.main a.active{color:var(--olive)}
 .signal span:nth-child(2){animation-delay:.85s}.signal span:nth-child(3){animation-delay:1.7s}
 @keyframes ring{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.25);opacity:0}}
 .signal svg{width:52px;height:52px;stroke:var(--lime)}
-.prob h2{font-size:clamp(1.8rem,3.4vw,2.7rem);max-width:22ch}
+.prob h2{font-size:clamp(1.8rem,3.4vw,2.7rem);max-width:24ch}
+.prob .q{display:block}
+.prob .q+.q{color:var(--lime)}
 .prob p{color:#d7ddd9;margin-top:14px;max-width:56ch;font-size:1.08rem}
 .prob .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .prob .btn-line{color:#fff}.prob .btn-line:hover{background:#fff;color:var(--ink)}
@@ -291,7 +363,7 @@ nav.main a.active{color:var(--olive)}
   <div class="wrap">
     <div class="signal" aria-hidden="true"><span></span><span></span><span></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1" fill="#ACBC35"/></svg></div>
     <div data-reveal>
-      <h2 id="probT" data-i18n="probT">هل تعاني من ضعف الإنترنت أو انقطاعه؟</h2>
+      <h2 id="probT"><span class="q" data-i18n="probQ1">هل تواجه مشكلات في الشبكة؟</span><span class="q" data-i18n="probQ2">هل تعاني من بطء الإنترنت؟</span></h2>
       <p data-i18n="probP">يشخّص مهندسو الشبكات الأربع سبب المشكلة ويعالجونها بسرعة، سواء كانت في التغطية أو الأجهزة أو التمديدات أو لدى مزوّد الخدمة.</p>
       <div class="ctas">
         <a class="btn btn-lime" href="tel:+966504391011" data-i18n="probCall">اتصل بنا الآن</a>
@@ -583,8 +655,8 @@ function onScroll(){
   hdr.classList.toggle("scrolled", y > 40);
   totop.classList.toggle("show", y > 700);
   if(par && !reduce){ const r = par.parentElement.getBoundingClientRect(); par.style.transform = "translateY(" + (r.top * -0.18).toFixed(1) + "px)"; }
-  let cur = 0;
-  sections.forEach((s,i)=>{ if(s && s.getBoundingClientRect().top < 140) cur = i; });
+  let cur = 0, best = -Infinity;
+  sections.forEach((s,i)=>{ if(!s) return; const t = s.getBoundingClientRect().top; if(t < 140 && t > best){ best = t; cur = i; } });
   links.forEach((a,i)=>a.classList.toggle("active", i===cur));
 }
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
@@ -631,6 +703,55 @@ function draw(){
   if(!reduce) requestAnimationFrame(draw);
 }
 requestAnimationFrame(draw);
+
+// clients carousel — edit this list: name/sector in Arabic & English, logo file in img/clients/
+const CLIENTS = [
+  {ar:"اسم العميل",en:"Client name",secAr:"القطاع الحكومي",secEn:"Government",logo:"",sample:true},
+  {ar:"اسم العميل",en:"Client name",secAr:"الاتصالات",secEn:"Telecom",logo:"",sample:true},
+  {ar:"اسم العميل",en:"Client name",secAr:"الضيافة والفنادق",secEn:"Hospitality",logo:"",sample:true},
+  {ar:"اسم العميل",en:"Client name",secAr:"النفط والطاقة",secEn:"Oil & energy",logo:"",sample:true},
+  {ar:"اسم العميل",en:"Client name",secAr:"التعليم",secEn:"Education",logo:"",sample:true},
+  {ar:"اسم العميل",en:"Client name",secAr:"الصحة",secEn:"Healthcare",logo:"",sample:true},
+];
+const clTrack = document.getElementById("clTrack"), clDots = document.getElementById("clDots");
+const escH = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function renderClients(){
+  const en = lang==="en";
+  clTrack.innerHTML = CLIENTS.map((c,i)=>{
+    const name = en ? c.en : c.ar, sec = en ? c.secEn : c.secAr;
+    const logo = c.logo ? '<img src="'+escH(c.logo)+'" alt="'+escH(name)+'" loading="lazy">' : '<span class="ph" aria-hidden="true">'+(i+1)+'</span>';
+    return '<article class="cl-card"><div class="cl-logo">'+logo+'</div><b>'+escH(name)+'</b><span class="sec">'+escH(sec)+'</span></article>';
+  }).join("");
+  clDots.innerHTML = CLIENTS.map((_,i)=>'<button type="button" aria-label="'+(i+1)+'"></button>').join("");
+  [...clDots.children].forEach((d,i)=>d.onclick=()=>goClient(i));
+  document.getElementById("clNote").hidden = !CLIENTS.some(c=>c.sample);
+  markDot();
+}
+let clIdx = 0;
+function goClient(i){
+  const cards = clTrack.children; if(!cards.length) return;
+  clIdx = (i + cards.length) % cards.length;
+  const card = cards[clIdx], tr = clTrack.getBoundingClientRect(), r = card.getBoundingClientRect();
+  const delta = document.dir==="rtl" ? r.right - tr.right : r.left - tr.left;
+  clTrack.scrollBy({left: delta, behavior: reduce?"auto":"smooth"});
+  markDot();
+}
+function markDot(){ [...clDots.children].forEach((d,i)=>d.setAttribute("aria-current", i===clIdx)); }
+clTrack.addEventListener("scroll",()=>{
+  const cards=[...clTrack.children]; if(!cards.length) return;
+  const tr = clTrack.getBoundingClientRect(); let best=0, bd=1e9;
+  cards.forEach((c,i)=>{ const r=c.getBoundingClientRect(); const d=Math.abs((document.dir==="rtl"? tr.right-r.right : r.left-tr.left)); if(d<bd){bd=d;best=i;} });
+  clIdx=best; markDot();
+},{passive:true});
+document.getElementById("clNext").onclick=()=>goClient(clIdx+1);
+document.getElementById("clPrev").onclick=()=>goClient(clIdx-1);
+clTrack.addEventListener("keydown",e=>{ const rtl=document.dir==="rtl";
+  if(e.key===(rtl?"ArrowLeft":"ArrowRight")){e.preventDefault();goClient(clIdx+1);} if(e.key===(rtl?"ArrowRight":"ArrowLeft")){e.preventDefault();goClient(clIdx-1);} });
+let clTimer=null, clHover=false;
+clTrack.parentElement.addEventListener("mouseenter",()=>clHover=true); clTrack.parentElement.addEventListener("mouseleave",()=>clHover=false);
+if(!reduce) clTimer=setInterval(()=>{ if(!clHover && !document.hidden){ const maxed = Math.abs(clTrack.scrollLeft) + clTrack.clientWidth >= clTrack.scrollWidth - 4; goClient(maxed ? 0 : clIdx+1); } },3800);
+renderClients();
+document.getElementById("langBtn").addEventListener("click",()=>{ renderClients(); clTrack.scrollLeft=0; clIdx=0; markDot(); });
 
 // form tabs
 const fbtns = [...document.querySelectorAll('.form-tabs [role="tab"]')];
