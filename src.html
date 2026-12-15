@@ -93,10 +93,10 @@ nav.main a.active{color:var(--olive)}
     <a class="brand" href="#top" aria-label="4N Telecom">{{LOGO}}</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav" data-i18n="menu">القائمة</button>
     <nav class="main" id="nav" aria-label="Main">
-      <a href="#top" data-i18n="navHome">الرئيسية</a>
       <a href="#internet" data-i18n="t1">حلول الإنترنت</a>
+      <a href="#enterprise" data-i18n="t5s">الشبكات المؤسسية</a>
       <a href="#infra" data-i18n="t2s">الشبكات والأبراج</a>
-      <a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a>
+      <a href="#cloud" data-i18n="t3n">السحابة ومراكز البيانات</a>
       <a href="#security" data-i18n="t4">الأمن السيبراني</a>
       <a href="#clients" data-i18n="navClients">يثقون بنا</a>
       <a href="#about" data-i18n="navAbout">من نحن</a>
@@ -129,7 +129,8 @@ nav.main a.active{color:var(--olive)}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 /* category tiles overlapping hero */
 .cats{position:relative;z-index:5;margin-top:-90px}
-.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.cats a{padding:24px 20px!important}
 .cats a{display:flex;flex-direction:column;gap:12px;height:100%;padding:26px 24px;background:var(--paper);border-radius:var(--r);text-decoration:none;color:var(--ink);box-shadow:0 18px 40px rgba(20,26,24,.12);border-bottom:4px solid transparent;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
 .cats a:hover{transform:translateY(-8px);border-color:var(--lime);box-shadow:0 26px 50px rgba(20,26,24,.18)}
 .cats .ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:#f1f4e0;color:var(--olive);transition:background .35s,color .35s}
@@ -137,6 +138,7 @@ nav.main a.active{color:var(--olive)}
 .cats .ico svg{width:28px;height:28px;stroke:currentColor}
 .cats b{font-size:1.08rem}
 .cats small{color:var(--ink-2);font-size:.9rem;line-height:1.6}
+@media (max-width:1100px){.cats ul{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:980px){.cats ul{grid-template-columns:1fr 1fr}.scroll-cue{display:none}}
 @media (max-width:560px){.cats ul{grid-template-columns:1fr}.cats{margin-top:-60px}.hero .wrap{padding-block:70px 110px}}
 </style>
@@ -159,6 +161,7 @@ nav.main a.active{color:var(--olive)}
 <div class="cats wrap">
   <ul>
     <li data-reveal><a href="#internet"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 5-4 13 0 18M12 3c4 5 4 13 0 18"/></svg></span><b data-i18n="t1">حلول الإنترنت</b><small data-i18n="c1">اتصال سريع ومستقر للأعمال، مع خطوط احتياطية.</small></a></li>
+    <li data-reveal style="transition-delay:.05s"><a href="#enterprise"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="9" y="2.5" width="6" height="5" rx="1"/><rect x="2.5" y="16.5" width="6" height="5" rx="1"/><rect x="15.5" y="16.5" width="6" height="5" rx="1"/><path d="M12 7.5v4.5M5.5 16.5V12h13v4.5"/></svg></span><b data-i18n="t5s">الشبكات المؤسسية</b><small data-i18n="c5">شبكات سلكية ولاسلكية ذكية لمقرّات العمل.</small></a></li>
     <li data-reveal style="transition-delay:.1s"><a href="#infra"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 6 8 21M12 6l4 15M9.3 16h5.4M10.3 11.5h3.4"/><path d="M8 4.5a6 6 0 0 1 8 0M5.5 2.5a10 10 0 0 1 13 0"/></svg></span><b data-i18n="t2s">الشبكات والأبراج</b><small data-i18n="c2">روابط لاسلكية بين المواقع وأبراج اتصالات.</small></a></li>
     <li data-reveal style="transition-delay:.2s"><a href="#cloud"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="3" width="16" height="6" rx="1.5"/><rect x="4" y="11" width="16" height="6" rx="1.5"/><path d="M8 6h.01M8 14h.01M8 21h8"/></svg></span><b data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</b><small data-i18n="c3">خوادم وتخزين وسحابة، مع خطط للتعافي.</small></a></li>
     <li data-reveal style="transition-delay:.3s"><a href="#security"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><b data-i18n="t4">الأمن السيبراني</b><small data-i18n="c4">حماية ومراقبة على مدار الساعة.</small></a></li>
@@ -179,7 +182,7 @@ nav.main a.active{color:var(--olive)}
   <div class="wrap">
     <ul>
       <li data-reveal><b><span class="count" data-to="15">0</span>+</b><span data-i18n="s1">عامًا من الخبرة منذ 2011</span></li>
-      <li data-reveal style="transition-delay:.1s"><b><span class="count" data-to="4">0</span></b><span data-i18n="s2">مجالات خدمة متكاملة</span></li>
+      <li data-reveal style="transition-delay:.1s"><b><span class="count" data-to="5">0</span></b><span data-i18n="s2">مجالات خدمة متكاملة</span></li>
       <li data-reveal style="transition-delay:.2s"><b><span class="count" data-to="9">0</span>+</b><span data-i18n="s3">شركاء تقنيون عالميون</span></li>
       <li data-reveal style="transition-delay:.3s"><b>EMEA</b><span data-i18n="s4">مشاريع في الشرق الأوسط وأوروبا وأفريقيا</span></li>
     </ul>
@@ -375,7 +378,7 @@ nav.main a.active{color:var(--olive)}
 
 <!-- ============ PROCESS ============ -->
 <style>
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;position:relative}
 .steps::before,.steps::after{content:"";position:absolute;top:27px;inset-inline:28px;height:2px;background:var(--line)}
 .steps::after{background:var(--lime);transform:scaleX(0);transform-origin:right;transition:transform 1.8s var(--ease)}
 [dir="ltr"] .steps::after{transform-origin:left}
@@ -383,7 +386,7 @@ nav.main a.active{color:var(--olive)}
 .steps li{position:relative;z-index:1}
 .steps .n{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--paper);border:2px solid var(--olive);color:var(--olive);font-weight:700;font-size:1.15rem;margin-bottom:18px;transition:background .4s,color .4s}
 .steps.in .n{background:var(--olive);color:#fff}
-.steps li:nth-child(2) .n{transition-delay:.45s}.steps li:nth-child(3) .n{transition-delay:.9s}.steps li:nth-child(4) .n{transition-delay:1.35s}
+.steps li:nth-child(2) .n{transition-delay:.35s}.steps li:nth-child(3) .n{transition-delay:.7s}.steps li:nth-child(4) .n{transition-delay:1.05s}.steps li:nth-child(5) .n{transition-delay:1.4s}
 .steps h3{font-size:1.1rem}
 .steps p{color:var(--ink-2);font-size:.95rem;margin-top:6px}
 @media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:36px}.steps::before,.steps::after{display:none}}
@@ -397,9 +400,10 @@ nav.main a.active{color:var(--olive)}
     </div>
     <ol class="steps" id="steps">
       <li><span class="n">1</span><h3 data-i18n="st1">الدراسة والمسح الميداني</h3><p data-i18n="st1p">نزور الموقع لفهم احتياجاتك وتقييم البنية الحالية.</p></li>
-      <li><span class="n">2</span><h3 data-i18n="st2">التصميم وعرض السعر</h3><p data-i18n="st2p">حل مفصّل بجدول زمني وتكلفة واضحة.</p></li>
-      <li><span class="n">3</span><h3 data-i18n="st3">التنفيذ والاختبار</h3><p data-i18n="st3p">فرق ميدانية معتمدة واختبارات قبول موثّقة.</p></li>
-      <li><span class="n">4</span><h3 data-i18n="st4">التشغيل والدعم</h3><p data-i18n="st4p">مراقبة وصيانة دورية ودعم على مدار الساعة.</p></li>
+      <li><span class="n">2</span><h3 data-i18n="st2">التصميم والتخطيط</h3><p data-i18n="st2p">تصميم هندسي للحل يتضمن المخططات والمواصفات الفنية.</p></li>
+      <li><span class="n">3</span><h3 data-i18n="st3">التكلفة وعرض السعر</h3><p data-i18n="st3p">تقدير دقيق للتكاليف بجدول زمني واضح.</p></li>
+      <li><span class="n">4</span><h3 data-i18n="st4">المخططات التنفيذية والتنفيذ</h3><p data-i18n="st4p">إعداد المخططات التنفيذية (Shop Drawings) وتنفيذها بفرق ميدانية معتمدة.</p></li>
+      <li><span class="n">5</span><h3 data-i18n="st5">اختبارات القبول والدعم</h3><p data-i18n="st5p">اختبارات قبول موثّقة، ثم مراقبة وصيانة ودعم على مدار الساعة.</p></li>
     </ol>
   </div>
 </section>
@@ -409,17 +413,20 @@ nav.main a.active{color:var(--olive)}
 .partners{padding:56px 0;background:var(--paper);border-block:1px solid var(--line);overflow:hidden}
 .partners h2{font-size:1.2rem;text-align:center;margin-bottom:26px;color:var(--ink-2);font-weight:600}
 .marquee{display:flex;direction:ltr;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.marquee ul{list-style:none;margin:0;padding:0;display:flex;gap:56px;padding-right:56px;flex:none;animation:slide 32s linear infinite}
+.marquee ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:72px;padding-right:72px;flex:none;animation:slide 30s linear infinite}
 .marquee:hover ul{animation-play-state:paused}
-.marquee li{font-weight:700;font-size:1.35rem;color:#8b958f;white-space:nowrap;transition:color .3s}
-.marquee li:hover{color:var(--olive)}
+.marquee li{flex:none;height:64px;display:flex;align-items:center}
+.marquee img{height:44px;width:auto;max-width:220px;object-fit:contain;filter:grayscale(1);opacity:.65;transition:filter .35s,opacity .35s,transform .35s}
+.marquee li:hover img{filter:none;opacity:1;transform:scale(1.06)}
+@media (max-width:600px){.marquee img{height:34px}.marquee ul{gap:48px;padding-right:48px}}
 @keyframes slide{to{transform:translateX(-100%)}}
 </style>
 <section class="partners" aria-labelledby="partnersT">
   <h2 id="partnersT" data-i18n="partnersT">شركاؤنا التقنيون</h2>
   <div class="marquee">
-    <ul><li>Cambium Networks</li><li>Zebra</li><li>Peplink</li><li>InfiNet Wireless</li><li>LightPointe</li><li>Meritech</li><li>Microsense</li><li>Comtech EF Data</li><li>iDirect</li></ul>
-    <ul aria-hidden="true"><li>Cambium Networks</li><li>Zebra</li><li>Peplink</li><li>InfiNet Wireless</li><li>LightPointe</li><li>Meritech</li><li>Microsense</li><li>Comtech EF Data</li><li>iDirect</li></ul>
+    <ul><li><img src="img/partners/cambium.svg" alt="Cambium Networks" loading="lazy"></li><li><img src="img/partners/zebra.svg" alt="Zebra" loading="lazy"></li><li><img src="img/partners/infinet.svg" alt="InfiNet Wireless" loading="lazy"></li><li><img src="img/partners/litepoint.svg" alt="LitePoint" loading="lazy"></li><li><img src="img/partners/meritech.png" alt="Meritech" loading="lazy"></li><li><img src="img/partners/microsens.png" alt="Microsens" loading="lazy"></li></ul>
+    <ul aria-hidden="true"><li><img src="img/partners/cambium.svg" alt="" loading="lazy"></li><li><img src="img/partners/zebra.svg" alt="" loading="lazy"></li><li><img src="img/partners/infinet.svg" alt="" loading="lazy"></li><li><img src="img/partners/litepoint.svg" alt="" loading="lazy"></li><li><img src="img/partners/meritech.png" alt="" loading="lazy"></li><li><img src="img/partners/microsens.png" alt="" loading="lazy"></li></ul>
+    <ul aria-hidden="true"><li><img src="img/partners/cambium.svg" alt="" loading="lazy"></li><li><img src="img/partners/zebra.svg" alt="" loading="lazy"></li><li><img src="img/partners/infinet.svg" alt="" loading="lazy"></li><li><img src="img/partners/litepoint.svg" alt="" loading="lazy"></li><li><img src="img/partners/meritech.png" alt="" loading="lazy"></li><li><img src="img/partners/microsens.png" alt="" loading="lazy"></li></ul>
   </div>
 </section>
 
@@ -502,6 +509,7 @@ textarea{min-height:120px;resize:vertical}
           <select id="d-svc" name="service" required>
             <option value="" data-i18n="oChoose">اختر…</option>
             <option value="internet" data-i18n="t1">حلول الإنترنت</option>
+            <option value="enterprise" data-i18n="t5">الشبكات المؤسسية والتنقل اللاسلكي</option>
             <option value="infra" data-i18n="t2">الشبكات والبنية التحتية والأبراج</option>
             <option value="cloud" data-i18n="t3">الخوادم والحوسبة السحابية ومراكز البيانات</option>
             <option value="security" data-i18n="t4">الأمن السيبراني</option>
@@ -527,6 +535,7 @@ textarea{min-height:120px;resize:vertical}
         <div class="field"><label data-i18n="lServices">الخدمات المطلوبة</label>
           <div class="checks" id="q-checks">
             <label><input type="checkbox" name="services" value="internet"><span data-i18n="t1">حلول الإنترنت</span></label>
+            <label><input type="checkbox" name="services" value="enterprise"><span data-i18n="t5s">الشبكات المؤسسية</span></label>
             <label><input type="checkbox" name="services" value="infra"><span data-i18n="t2s">الشبكات والأبراج</span></label>
             <label><input type="checkbox" name="services" value="cloud"><span data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</span></label>
             <label><input type="checkbox" name="services" value="security"><span data-i18n="t4">الأمن السيبراني</span></label>
@@ -576,6 +585,7 @@ footer a:hover{color:var(--lime)}
         <h4 data-i18n="navServices">خدماتنا</h4>
         <ul>
           <li><a href="#internet" data-i18n="t1">حلول الإنترنت</a></li>
+          <li><a href="#enterprise" data-i18n="t5s">الشبكات المؤسسية</a></li>
           <li><a href="#infra" data-i18n="t2s">الشبكات والأبراج</a></li>
           <li><a href="#cloud" data-i18n="t3s">الحوسبة السحابية ومراكز البيانات</a></li>
           <li><a href="#security" data-i18n="t4">الأمن السيبراني</a></li>
