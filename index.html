@@ -754,7 +754,11 @@ document.querySelectorAll("form.form-pane").forEach(form=>{
     const titles = {contact:"Contact request",demo:"Demo request",quote:"Quote request"};
     if(CONFIG.formEndpoint){
       data.set("request_type",kind); data.set("services", data.getAll("services").join(", "));
-      try{ const r = await fetch(CONFIG.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}}); if(!r.ok) throw 0;
+      try{
+        // The host answers the first PHP request with a tiny "humans" check that sets a cookie: set it and retry once.
+        let r = await fetch(CONFIG.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}});
+        if(r.status===409){ const m=(await r.text()).match(/document\.cookie\s*=\s*["']([^"']+)["']/); if(m){ document.cookie=m[1]; r = await fetch(CONFIG.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}}); } }
+        const j = await r.json().catch(()=>({})); if(!r.ok || !j.ok) throw 0;
         form.reset(); msg.className="form-msg ok"; msg.textContent=t("msgOk"); }
       catch(_){ msg.className="form-msg err"; msg.textContent=t("msgFail"); }
     } else {
