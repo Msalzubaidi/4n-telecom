@@ -446,6 +446,7 @@ textarea{min-height:120px;resize:vertical}
         <button role="tab" id="ft-quote" aria-controls="f-quote" aria-selected="false" tabindex="-1" data-i18n="fQuote">طلب عرض سعر</button>
       </div>
       <form class="form-pane" id="f-contact" role="tabpanel" aria-labelledby="ft-contact" data-kind="contact" novalidate>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="row">
           <div class="field"><label for="c-name" data-i18n="lName">الاسم الكامل</label><input id="c-name" name="name" required autocomplete="name"></div>
           <div class="field"><label for="c-email" data-i18n="lEmail">البريد الإلكتروني</label><input id="c-email" name="email" type="email" required autocomplete="email" dir="ltr"></div>
@@ -456,6 +457,7 @@ textarea{min-height:120px;resize:vertical}
         <p class="form-msg" role="status"></p>
       </form>
       <form class="form-pane" id="f-demo" role="tabpanel" aria-labelledby="ft-demo" data-kind="demo" novalidate hidden>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="row">
           <div class="field"><label for="d-name" data-i18n="lName">الاسم الكامل</label><input id="d-name" name="name" required autocomplete="name"></div>
           <div class="field"><label for="d-company" data-i18n="lCompany">اسم الشركة</label><input id="d-company" name="company" required autocomplete="organization"></div>
@@ -478,6 +480,7 @@ textarea{min-height:120px;resize:vertical}
         <p class="form-msg" role="status"></p>
       </form>
       <form class="form-pane" id="f-quote" role="tabpanel" aria-labelledby="ft-quote" data-kind="quote" novalidate hidden>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="row">
           <div class="field"><label for="q-name" data-i18n="lName">الاسم الكامل</label><input id="q-name" name="name" required autocomplete="name"></div>
           <div class="field"><label for="q-company" data-i18n="lCompany">اسم الشركة</label><input id="q-company" name="company" required autocomplete="organization"></div>
@@ -567,8 +570,9 @@ footer a:hover{color:var(--lime)}
 <script>
 {
 const CONFIG = {
-  formEndpoint: "", // ضع رابط Formspree هنا لاستقبال الطلبات على البريد مباشرة
-  emails: { contact: "info@4ntelecom.com", demo: "sales@4ntelecom.com", quote: "sales@4ntelecom.com" }
+  // On the company's server the forms post to send.php (all requests → info@4ntelecom.com); elsewhere (preview copies) they open the e-mail app.
+  formEndpoint: /(^|\.)4ntelecom\.com$/i.test(location.hostname) ? "send.php" : "",
+  emails: { contact: "info@4ntelecom.com", demo: "info@4ntelecom.com", quote: "info@4ntelecom.com" }
 };
 const EN = {{EN_DICT}};
 const AR_MSG = {msgOk:"شكرًا لك، تم إرسال طلبك وسنرد عليك خلال يوم عمل واحد.",msgMail:"تم فتح برنامج البريد والطلب جاهز، اضغط «إرسال» لإتمامه.",msgErr:"يُرجى تعبئة الحقول المحددة.",msgFail:"تعذّر الإرسال. تحقّق من الاتصال وحاول مجددًا، أو راسلنا عبر البريد الإلكتروني مباشرة."};
@@ -706,7 +710,7 @@ document.querySelectorAll("form.form-pane").forEach(form=>{
     const data = new FormData(form), kind = form.dataset.kind;
     const titles = {contact:"Contact request",demo:"Demo request",quote:"Quote request"};
     if(CONFIG.formEndpoint){
-      data.append("_subject","4N Telecom — "+titles[kind]); data.append("request_type",kind);
+      data.set("request_type",kind); data.set("services", data.getAll("services").join(", "));
       try{ const r = await fetch(CONFIG.formEndpoint,{method:"POST",body:data,headers:{Accept:"application/json"}}); if(!r.ok) throw 0;
         form.reset(); msg.className="form-msg ok"; msg.textContent=t("msgOk"); }
       catch(_){ msg.className="form-msg err"; msg.textContent=t("msgFail"); }
